@@ -1,6 +1,6 @@
 # Differences and tests
 
-State of 1.0.0, 31 December 2026. Reference: `NIJNTJE1.EXE` 1.1 (October 1997) in Windows 3.1 in DOSBox Staging. Full parity is not claimed.
+State of 1.0.1, 31 December 2026. Reference: `NIJNTJE1.EXE` 1.1 (October 1997) in Windows 3.1 in DOSBox Staging. Full parity is not claimed.
 
 ## Compared with the original
 
@@ -31,6 +31,21 @@ Added: touch cursor, controller, pause, volume, fullscreen, F9, the skip button,
 
 The program moves things only in the slide of a new picture: a Windows timer of 55 ms, 8 to 20 steps. The port keeps those steps and plays them at an even 50 to 67 ms. There is no movement or physics per picture, no camera and no interpolation, so a faster display changes nothing and there is no frame limit to remove. The page itself draws at the speed of the display.
 
+## Tests of 1.0.1
+
+Only what the change of the drawing can affect was repeated. The translated program and the sounds are the same bytes as in 1.0.0.
+
+| Test | Result |
+|---|---|
+| Released 1.0.0 in WebKit: the fill in the game's picture is yellow, the window still white after 3 seconds | fault confirmed |
+| Played as for 1.0.0, now with a photograph of the window. Chromium, Firefox, WebKit, each also at phone size, installed Chrome and Firefox | passed |
+| Chrome on Android 15 (emulator, real taps, turned) | passed |
+| Touch cursor, simulated controller, F9 and skip in WebKit | passed |
+| Website update from the released 1.0.0, Chromium | passed |
+| Processor time and memory, a phone's screen | 1.3 ms per picture; memory level at 67 MB |
+
+Safari itself was not tried.
+
 ## Tests of 1.0.0
 
 | Test | Result |
@@ -54,6 +69,7 @@ Not tested: a real printer, a real controller, a real iPhone, iPad or Android de
 | Prints were blank | the translator's `fxch` with one operand exchanged a value with itself | print picture in `check-controls.mjs pad` |
 | Print button grey for minutes after setting a delay | the clock started at 0 | the same |
 | Fonts broken after an answer cut in half | no length to compare with | `check-limit.mjs`, round `cut` |
+| In WebKit the screen stayed one picture behind while nothing moved, so a coloured area stayed white (1.0.0; fixed in 1.0.1) | WebKit shows a canvas one drawing late; a still picture is now drawn two more times | `game.mjs`: one pixel from a photograph of the window; fails on 1.0.0 in WebKit |
 | Alt+Shift+F1 missed when released quickly | the key state was read too late | `check-controls.mjs` |
 
 No defects are open.

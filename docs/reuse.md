@@ -38,4 +38,5 @@ What each still needs:
 | `tools/explore.mjs` | plays the same steps in the port | new |
 | `tools/help-from-rtf.py` | WinHelp file (through helpdeco) to one JSON file with pictures and links, shown by the page | new |
 | `source/web/main.js` | page with touch cursor, controller, pause, F9, settings, developer switches as lines in the .INI file | `files.json` now holds the size of every file, so an answer that ends early is noticed for each of them, also when the server gives no length |
+| `source/web/main.js` `draw()` | shows the game's picture | draws a still picture two more times: WebKit otherwise shows the picture before it. `seen()` in `tools/lib/play.mjs` reads what is on the screen; the game's own picture was right all the time. Found in Nijntje en het Feest |
 | `tools/lib/play.mjs` `still()` | waits until the picture stands still | these programs ignore their buttons while a picture slides in; a test that clicks earlier fails now and then |

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (31 December 2026)
+
+- In browsers built on WebKit, the engine of Safari, the screen could stay one picture behind while nothing moved: a coloured area stayed white until something else changed. It now shows the current picture.
+
 ## 1.0.0 (31 December 2026)
 
 First release: the CD-ROM from 1997 in the browser and as an app for Windows, Linux and macOS.

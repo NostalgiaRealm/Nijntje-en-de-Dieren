@@ -6,7 +6,7 @@ The site is the folder `dist/`, made by `npm run recompile && npm run build`. It
 dist/
 ├── index.html, coi-sw.js     the page (names the release it loads) and the isolation fallback
 ├── licenses/                 the licence of the fonts
-├── v/1.0.0/                  one folder per release, never changed after it is published
+├── v/1.0.1/                  one folder per release, never changed after it is published
 │   ├── src/web/              main.js, worker.js, style.css, icon.png
 │   └── game/                 nijntje1.wasm, start.pack (pictures and texts), files.json, fonts, help
 └── disc/                     the sounds of the CD, unchanged

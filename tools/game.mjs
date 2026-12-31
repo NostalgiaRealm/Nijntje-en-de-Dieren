@@ -1,5 +1,5 @@
 // How the port kit's checks (tools/kit/) play this game: recompiled code in a worker, mouse or finger.
-import { at, still, back, boot, click, colour, ini, isColour, open, options, st, until } from './lib/play.mjs';
+import { at, still, back, boot, click, colour, ini, isColour, open, options, seen, st, until } from './lib/play.mjs';
 const YELLOW = '#fdd01c';
 export default {
   title: 'Nijntje en de Dieren', github: 'NostalgiaRealm/Nijntje-en-de-Dieren', gitlab: 'Nostalgia_Realm/Nijntje-en-de-Dieren',
@@ -15,7 +15,9 @@ export default {
     await boot(p); await p.shot('menu');
     // colouring: yellow on the small rabbit's head, to the next picture and back
     await open(p, 'TfrmKleur'); await click(p, 45, 55); await click(p, 245, 240);
-    await isColour(p, 245, 240, YELLOW, 'the yellow fill'); check('colouring fills the picture', true); await p.shot('coloured');
+    await isColour(p, 245, 240, YELLOW, 'the yellow fill'); check('colouring fills the picture', true);
+    if (p.kind === 'browser') { await p.sleep(400); const c = await seen(p, 294, 238); check('the screen shows the fill too', c === YELLOW, c); }   // away from the cursor
+    await p.shot('coloured');
     if (p.turn) { await p.turn(); await click(p, 125, 55); await click(p, 410, 250); await isColour(p, 410, 250, '#ff3c1e', 'the red fill'); check('after turning the phone it still colours', true); await p.shot('coloured-turned'); }
     // the original gives a fresh picture when you come back to a page, the port too
     const first = () => p.page.evaluate(() => { const f = __game.picture(); let n = 0; for (let y = 100; y < 450; y++) for (let x = 156; x < 508; x++) n = (n * 31 + f[y * 640 + x]) | 0; return n; });

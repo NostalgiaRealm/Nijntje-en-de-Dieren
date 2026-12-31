@@ -1,6 +1,7 @@
 // This game's steps for the checks, on top of the port kit's player p (tools/kit/lib.mjs): places are in the
 // game's own 640x480 pixels. With a finger the cursor is slid there and tapped (the port's default).
 import { touchpad } from './touch.mjs';
+import { decode } from '../screens.mjs';
 export const ACTIVITY = { TfrmLees: [245, 227], TfrmKleur: [390, 227], TfrmStempel: [245, 372], TfrmWatIsDit: [390, 372] };
 export const BACK = { TfrmLees: [577, 433], TfrmKleur: [585, 393], TfrmStempel: [601, 393], TfrmWatIsDit: [585, 377] };
 export const st = (p) => p.page.evaluate(() => window.__game.state());
@@ -35,3 +36,8 @@ export async function back(p) { await still(p); const s = (await st(p)).screen; 
 export async function options(p) { await p.press('#b-settings'); await p.page.locator('#s-options').scrollIntoViewIfNeeded(); await p.press('#s-options'); await screen(p, 'TfrmOptions'); await p.sleep(400); }
 /** One value from the game's .INI file on drive C:. */
 export const ini = (p, section, key) => p.page.evaluate(([s, k]) => { const t = window.__game.ini().split(`[${s}]`)[1].split('\n[')[0]; return (new RegExp(`^${k}=(.*)$`, 'im').exec(t) || [])[1]?.trim(); }, [section, key]);
+/** The colour the player sees at that place, from a photograph of the window. The game's own picture can be right while the screen is a picture behind (WebKit). */
+export async function seen(p, x, y) {
+  const [cx, cy] = await at(p, x, y), { rgb } = decode(await p.page.screenshot({ clip: { x: Math.round(cx), y: Math.round(cy), width: 1, height: 1 }, scale: 'css' }));
+  return '#' + [0, 1, 2].map((k) => rgb[k].toString(16).padStart(2, '0')).join('');
+}
