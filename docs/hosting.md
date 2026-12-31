@@ -19,7 +19,7 @@ dist/
 | `application/wasm`, `application/json`, `text/javascript`, `text/css`, `audio/wav` | browsers refuse other types for modules |
 | `Cache-Control: no-cache` on `index.html` | the page names the release. `v/<version>/` and `disc/` may be cached for a long time |
 
-Use gzip for scripts, JSON, `nijntje1.wasm` (8.1 MB becomes 0.4 MB) and `start.pack` (4.3 MB becomes 0.2 MB), with `Vary: Accept-Encoding`. Whole files are fetched, never ranges.
+Use gzip for scripts, JSON, `nijntje1.wasm` (8.1 MB becomes 0.4 MB) and `start.pack` (4.3 MB becomes 0.2 MB), with `Vary: Accept-Encoding`. Leave the sounds in `disc/` uncompressed. Whole files are fetched, never ranges.
 
 ## Your own copy
 
