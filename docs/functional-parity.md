@@ -44,6 +44,7 @@ Only what the change of the drawing can affect was repeated. The translated prog
 | Website update from the released 1.0.0, Chromium | passed |
 | The packages of 1.0.1: Linux folder and AppImage (played unpacked by its own `APPIMAGE_EXTRACT_AND_RUN`; started normally up to the start screen), Windows installer and zip under Wine (new prefixes, two cold starts photographed, played with a restart) | passed |
 | Processor time and memory, a phone's screen | 1.3 ms per picture; memory level at 67 MB |
+| Public website, 31 December 2026: returning players from the live 1.0.0 in Chromium, Firefox and WebKit and a tab left open during the switch; files, gzip, ranges, 404 and 416 answers; played as a new visitor in the three browsers and at phone size in WebKit | passed (320 file checks) |
 
 Safari itself was not tried.
 
