@@ -1,0 +1,74 @@
+
+/* ==== FUN_1030_8ac8 @ 1030:8ac8 ==== 
+ * signature: undefined __stdcall16far FUN_1030_8ac8(uint param_1, int param_2, int param_3, int * param_4)
+ * body: 1030:8ac8-1030:8c61
+ */
+
+void __stdcall16far FUN_1030_8ac8(uint param_1,int param_2,int param_3,int *param_4)
+
+{
+  int iVar1;
+  undefined2 uVar2;
+  undefined2 unaff_CS;
+  undefined2 unaff_SS;
+  int *piVar3;
+  undefined2 uVar4;
+  int iVar5;
+  int local_a;
+  int local_8;
+  int local_6;
+  int local_4;
+  
+  local_4 = 0;
+  local_6 = 0;
+  if ((param_1 & 0x100) == 0) {
+    if ((param_1 & 0x200) == 0) {
+      local_4 = DAT_1058_82bc;
+      local_6 = DAT_1058_82c0;
+    }
+    else {
+      local_4 = DAT_1058_82c0;
+      local_6 = DAT_1058_82bc;
+    }
+  }
+  local_8 = 4;
+  SETBKMODE(unaff_CS,1);
+  SETTEXTCOLOR((char *)s_Show_Status_Bar_1058_1326 + 2,DAT_1058_82d4,DAT_1058_82d6);
+  SETBKCOLOR((char *)s_Show_Status_Bar_1058_1326 + 2,DAT_1058_82c8,DAT_1058_82ca);
+  piVar3 = (int *)param_4;
+  uVar2 = (undefined2)((ulong)param_4 >> 0x10);
+  if ((local_4 != 0) &&
+     (iVar1 = SELECTOBJECT((char *)s_Show_Status_Bar_1058_1326 + 2,local_4), iVar1 != 0)) {
+    PATBLT((char *)s_Show_Status_Bar_1058_1326 + 2,0x21,0xf0,0xffff,(*param_4 - piVar3[2]) + 1,
+           piVar3[3],piVar3[2]);
+    PATBLT((char *)s_Show_Status_Bar_1058_1326 + 2,0x21,0xf0,(piVar3[1] - piVar3[3]) + 1,0xffff,
+           piVar3[3],piVar3[2]);
+    SELECTOBJECT((char *)s_Show_Status_Bar_1058_1326 + 2,iVar1);
+  }
+  if ((local_6 != 0) &&
+     (iVar1 = SELECTOBJECT((char *)s_Show_Status_Bar_1058_1326 + 2,local_6), iVar1 != 0)) {
+    PATBLT((char *)s_Show_Status_Bar_1058_1326 + 2,0x21,0xf0,1,piVar3[2] - *param_4,piVar3[1],
+           *param_4);
+    PATBLT((char *)s_Show_Status_Bar_1058_1326 + 2,0x21,0xf0,piVar3[3] - piVar3[1],1,piVar3[1],
+           *param_4);
+    SELECTOBJECT((char *)s_Show_Status_Bar_1058_1326 + 2,iVar1);
+  }
+  if ((param_3 != 0 || param_2 != 0) && ((param_1 & 0x400) == 0)) {
+    local_a = *param_4;
+    local_8 = piVar3[1];
+    local_6 = piVar3[2];
+    local_4 = piVar3[3];
+    INFLATERECT((char *)s_Show_Status_Bar_1058_1326 + 2,0xffff,0xfffe,&local_a);
+    SETTEXTALIGN((char *)s_Show_Status_Bar_1058_1326 + 2,8);
+    uVar4 = 4;
+    piVar3 = &local_a;
+    iVar1 = param_3;
+    iVar5 = local_4;
+    uVar2 = LSTRLEN((char *)s_Show_Status_Bar_1058_1326 + 2,param_2);
+    EXTTEXTOUT((char *)s_Show_Status_Bar_1058_1326 + 2,0,0,uVar2,param_3,param_2,iVar1,piVar3,
+               unaff_SS,uVar4,iVar5);
+  }
+  return;
+}
+
+

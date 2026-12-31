@@ -1,0 +1,186 @@
+address,length,type,value,referenced_from_functions
+1008:a188,22,string,Bogus message code %d,
+1008:a19e,58,string,"Sorry, there are legal restrictions on arithmetic coding",
+1008:a1d8,32,string,"ALIGN_TYPE is wrong, please fix",
+1008:a1f8,37,string,"MAX_ALLOC_CHUNK is wrong, please fix",
+1008:a21e,26,string,Bogus buffer control mode,
+1008:a238,32,string,Invalid component ID %d in SOS,
+1008:a258,40,string,IDCT output block size %d not supported,
+1008:a280,24,string,Bogus input colorspace,
+1008:a298,22,string,Bogus JPEG colorspace,
+1008:a2ae,20,string,Bogus marker length,
+1008:a2c2,48,string,Sampling factors too large for interleaved scan,
+1008:a2f2,28,string,Invalid memory pool code %d,
+1008:a30e,35,string,Unsupported JPEG data precision %d,
+1008:a332,55,string,Invalid progressive parameters Ss=%d Se=%d Ah=%d Al=%d,
+1008:a36a,55,string,Invalid progressive parameters at scan script entry %d,
+1008:a3a2,23,string,Bogus sampling factors,
+1008:a3ba,32,string,Invalid scan script at entry %d,
+1008:a3da,42,string,Improper call to JPEG library in state %d,
+1008:a404,28,string,Bogus virtual array access,
+1008:a420,44,string,Buffer passed to JPEG library is too small,
+1008:a44c,28,string,Suspension not allowed here,
+1008:a468,37,string,CCIR601 sampling not implemented yet,
+1008:a48e,38,string,"Too many color components: %d, max %d",
+1008:a4b4,37,string,Unsupported color conversion request,
+1008:a4da,19,string,Bogus DAC index %d,
+1008:a4ee,22,string,Bogus DAC value 0x%x,
+1008:a504,17,string,Bogus DHT counts,
+1008:a516,19,string,Bogus DHT index %d,
+1008:a52a,19,string,Bogus DQT index %d,
+1008:a53e,38,string,Empty JPEG image (DNL not supported),
+1008:a564,21,string,Read from EMS failed,
+1008:a57a,20,string,Write to EMS failed,
+1008:a58e,34,string,Didn't expect more than one scan,
+1008:a5b0,22,string,Input file read error,
+1008:a5c6,47,string,Output file write error --- out of disk space?,
+1008:a5f6,40,string,Fractional sampling not implemented yet,
+1008:a61e,34,string,Huffman code size table overflow,
+1008:a640,33,string,Missing Huffman code table entry,
+1008:a662,47,string,Maximum supported image dimension is %u pixels,
+1008:a692,18,string,Empty input file,
+1008:a6a4,28,string,Premature end of input file,
+1008:a6c0,62,string,Cannot transcode due to multiple use of quantization table %d,
+1008:a6fe,39,string,Scan script does not transmit all data,
+1008:a726,39,string,Invalid color quantization mode change,
+1008:a74e,20,string,Not implemented yet,
+1008:a762,46,string,Requested feature was omitted at compile time,
+1008:a790,28,string,Backing store not supported,
+1008:a7ac,37,string,Huffman table 0x%02x was not defined,
+1008:a7d2,34,string,JPEG datastream contains no image,
+1008:a7f4,42,string,Quantization table 0x%02x was not defined,
+1008:a81e,43,string,Not a JPEG file: starts with 0x%02x 0x%02x,
+1008:a84a,30,string,Insufficient memory (case %d),
+1008:a868,46,string,Cannot quantize more than %d color components,
+1008:a896,40,string,Cannot quantize to fewer than %d colors,
+1008:a8be,39,string,Cannot quantize to more than %d colors,
+1008:a8e6,46,string,Invalid JPEG file structure: two SOF markers,
+1008:a914,48,string,Invalid JPEG file structure: missing SOS marker,
+1008:a944,42,string,Unsupported JPEG process: SOF type 0x%02x,
+1008:a96e,46,string,Invalid JPEG file structure: two SOI markers,
+1008:a99c,44,string,Invalid JPEG file structure: SOS before SOF,
+1008:a9c8,36,string,Failed to create temporary file %s,
+1008:a9ec,30,string,Read failed on temporary file,
+1008:aa0a,30,string,Seek failed on temporary file,
+1008:aa28,54,string,Write failed on temporary file --- out of disk space?,
+1008:aa5e,42,string,Application transferred too few scanlines,
+1008:aa88,32,string,Unsupported marker type 0x%02x,
+1008:aaa8,36,string,Virtual array controller messed up,
+1008:aacc,40,string,Image too wide for this implementation,
+1008:aaf4,21,string,Read from XMS failed,
+1008:ab0a,20,string,Write to XMS failed,
+1008:ab1e,35,string,"Copyright (C) 1995, Thomas G. Lane",
+1008:ab4e,62,string,Caution: quantization tables are too coarse for baseline JPEG,
+1008:ab8c,66,string,"Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d",
+1008:abce,42,string,"Unknown APP0 marker (not JFIF), length %u",
+1008:abf8,44,string,"Unknown APP14 marker (not Adobe), length %u",
+1008:ac24,40,string,Define Arithmetic Table 0x%02x: 0x%02x,
+1008:ac4c,28,string,Define Huffman Table 0x%02x,
+1008:ac68,44,string,Define Quantization Table %d  precision %d,
+1008:ac94,28,string,Define Restart Interval %u,
+1008:acb0,20,string,Freed EMS handle %u,
+1008:acc4,24,string,Obtained EMS handle %u,
+1008:acdc,13,string,End Of Image,
+1008:acea,40,string,        %3d %3d %3d %3d %3d %3d %3d %3d,
+1008:ad12,36,string,"JFIF APP0 marker, density %dx%d  %d",
+1008:ad36,60,string,Warning: thumbnail image size does not match data length %u,
+1008:ad72,43,string,Unknown JFIF minor revision number %d.%02d,
+1008:ad9e,34,string,    with %d x %d thumbnail image,
+1008:adc0,34,string,"Skipping marker 0x%02x, length %u",
+1008:ade2,26,string,Unexpected marker 0x%02x,
+1008:ae24,36,string,Quantizing to %d = %d*%d*%d colors,
+1008:ae48,24,string,Quantizing to %d colors,
+1008:ae60,36,string,Selected %d colors for quantization,
+1008:ae84,37,string,"At marker 0x%02x, recovery action %d",
+1008:aeb0,57,string,Smoothing not supported with nonstandard sampling ratios,
+1008:aeea,58,string,"Start Of Frame 0x%02x: width=%u, height=%u, components=%d",
+1008:af24,32,string,    Component %d: %dhx%dv q=%d,
+1008:af44,16,string,Start of Image,
+1008:af54,29,string,Start Of Scan: %d components,
+1008:af72,30,string,    Component %d: dc=%d ac=%d,
+1008:af90,29,string,"  Ss=%d, Se=%d, Ah=%d, Al=%d",
+1008:afae,26,string,Closed temporary file %s,
+1008:afc8,25,string,Opened temporary file %s,
+1008:afe2,52,string,"Unrecognized component IDs %d %d %d, assuming YCbCr",
+1008:b016,20,string,Freed XMS handle %u,
+1008:b02a,23,string,Obtained XMS handle %u,
+1008:b042,38,string,Unknown Adobe color transform code %d,
+1008:b068,66,string,Inconsistent progression sequence for component %d coefficient %d,
+1008:b0aa,60,string,Corrupt JPEG data: %u extraneous bytes before marker 0x%02x,
+1008:b0e6,50,string,Corrupt JPEG data: premature end of data segment,
+1008:b118,36,string,Corrupt JPEG data: bad Huffman code,
+1008:b13c,46,string,Warning: unknown JFIF revision number %d.%02d,
+1008:b16a,27,string,Premature end of JPEG file,
+1008:b186,56,string,Corrupt JPEG data: found marker 0x%02x instead of RST%d,
+1008:b1be,43,string,Invalid SOS parameters for sequential JPEG,
+1008:b1ea,43,string,Application transferred too many scanlines,
+1010:3d7e,32,string,Unsupported BMP colormap format,
+1010:3d9e,43,string,Only 8- and 24-bit BMP files are supported,
+1010:3dca,36,string,Invalid BMP file: bad header length,
+1010:3dee,42,string,Invalid BMP file: biPlanes not equal to 1,
+1010:3e18,36,string,BMP output must be grayscale or RGB,
+1010:3e3c,41,string,"Sorry, compressed BMPs not yet supported",
+1010:3e66,40,string,Not a BMP file - does not start with BM,
+1010:3e8e,23,string,%ux%u 24-bit BMP image,
+1010:3ea6,34,string,%ux%u 8-bit colormapped BMP image,
+1010:3ec8,28,string,%ux%u 24-bit OS2 BMP image,
+1010:3ee4,38,string,%ux%u 8-bit colormapped OS2 BMP image,
+1010:3f0a,31,string,Targa support was not compiled,
+1010:3f2a,51,string,Color map file is invalid or of unsupported format,
+1010:3f5e,54,string,Output file format cannot handle %d colormap entries,
+1010:3f94,14,string,ungetc failed,
+1010:3fa2,31,string,Unrecognized input file format,
+1010:3fc2,31,string,Unsupported output file format,
+1018:05f0,112,unicode,/cB8Bcccccccccccccccccccccccccccccccccccccccccccccccccc,
+1018:0d22,26,string,"R6000
+- stack overflow
+",1000:1eb2
+1018:0d3e,31,string,"R6003
+- integer divide by 0
+",
+1018:0d5f,44,string,"R6009
+- not enough space for environment
+",
+1018:0d8d,33,string,"R6018
+- unexpected heap error
+",
+1018:0db5,16,string,run-time error ,
+1018:0dc7,47,string,"M6101: MATH
+- floating-point error: invalid
+",
+1018:0df8,48,string,"M6102: MATH
+- floating-point error: denormal
+",
+1018:0e2a,51,string,"M6103: MATH
+- floating-point error: divide by 0
+",
+1018:0e5f,48,string,"M6104: MATH
+- floating-point error: overflow
+",
+1018:0e91,49,string,"M6105: MATH
+- floating-point error: underflow
+",
+1018:0ec4,47,string,"M6106: MATH
+- floating-point error: inexact
+",
+1018:0ef5,50,string,"M6107: MATH
+- floating-point error: unemulated
+",
+1018:0f29,51,string,"M6108: MATH
+- floating-point error: square root
+",
+1018:0f5e,56,string,"M6109: MATH
+- floating-point error: integer overflow
+",
+1018:0f98,54,string,"M6110: MATH
+- floating-point error: stack overflow
+",
+1018:0fd0,55,string,"M6111: MATH
+- floating-point error: stack underflow
+",
+1018:1009,60,string,"M6100: MATH
+- floating-point error: explicitly generated
+",
+1018:1047,45,string,"R6002
+- floating-point support not loaded
+",

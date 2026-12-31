@@ -1,0 +1,979 @@
+{
+ "reference": "NIJNTJE1.EXE 1.1 from the 1997 disc in Windows 3.1 in DOSBox Staging, 640x480, 256 colours, steps by tools/original/win31.py",
+ "port": "the browser build in Playwright Chromium, the game picture itself (640x480), steps by tools/explore.mjs",
+ "gamma": 1,
+ "screens": [
+  {
+   "id": "menu",
+   "source": "TfrmMenu",
+   "how": "the first screen",
+   "reference": "screens/original/menu.png",
+   "port": "screens/port/menu.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "lees-1",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 1",
+   "reference": "screens/original/lees-1.png",
+   "port": "screens/port/lees-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-2",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 2",
+   "reference": "screens/original/lees-2.png",
+   "port": "screens/port/lees-2.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-3",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 3",
+   "reference": "screens/original/lees-3.png",
+   "port": "screens/port/lees-3.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-4",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 4",
+   "reference": "screens/original/lees-4.png",
+   "port": "screens/port/lees-4.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-5",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 5",
+   "reference": "screens/original/lees-5.png",
+   "port": "screens/port/lees-5.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-6",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 6",
+   "reference": "screens/original/lees-6.png",
+   "port": "screens/port/lees-6.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-7",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 7",
+   "reference": "screens/original/lees-7.png",
+   "port": "screens/port/lees-7.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-8",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 8",
+   "reference": "screens/original/lees-8.png",
+   "port": "screens/port/lees-8.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-9",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 9",
+   "reference": "screens/original/lees-9.png",
+   "port": "screens/port/lees-9.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-10",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 10",
+   "reference": "screens/original/lees-10.png",
+   "port": "screens/port/lees-10.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-11",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 11",
+   "reference": "screens/original/lees-11.png",
+   "port": "screens/port/lees-11.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-12",
+   "source": "TfrmLees, 1000:097d",
+   "how": "reading, page 12",
+   "reference": "screens/original/lees-12.png",
+   "port": "screens/port/lees-12.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "lees-13",
+   "source": "TfrmLees, 1000:097d",
+   "how": "one page after the last: a blank page",
+   "reference": "screens/original/lees-13.png",
+   "port": "screens/port/lees-13.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-1",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 1",
+   "reference": "screens/original/kleur-1.png",
+   "port": "screens/port/kleur-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-2",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 2",
+   "reference": "screens/original/kleur-2.png",
+   "port": "screens/port/kleur-2.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-3",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 3",
+   "reference": "screens/original/kleur-3.png",
+   "port": "screens/port/kleur-3.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-4",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 4",
+   "reference": "screens/original/kleur-4.png",
+   "port": "screens/port/kleur-4.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-5",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 5",
+   "reference": "screens/original/kleur-5.png",
+   "port": "screens/port/kleur-5.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-6",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 6",
+   "reference": "screens/original/kleur-6.png",
+   "port": "screens/port/kleur-6.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-7",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 7",
+   "reference": "screens/original/kleur-7.png",
+   "port": "screens/port/kleur-7.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-8",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 8",
+   "reference": "screens/original/kleur-8.png",
+   "port": "screens/port/kleur-8.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-9",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 9",
+   "reference": "screens/original/kleur-9.png",
+   "port": "screens/port/kleur-9.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-10",
+   "source": "TfrmKleur, 1008:0f63",
+   "how": "colouring, picture 10",
+   "reference": "screens/original/kleur-10.png",
+   "port": "screens/port/kleur-10.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-yellow",
+   "source": "TfrmKleur, 1008:18cb",
+   "how": "colouring: the yellow pot, then a rabbit",
+   "reference": "screens/original/kleur-yellow.png",
+   "port": "screens/port/kleur-yellow.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-colours",
+   "source": "TfrmKleur, 1008:18cb",
+   "how": "colouring: three colours, one of them on the background",
+   "reference": "screens/original/kleur-colours.png",
+   "port": "screens/port/kleur-colours.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "kleur-print",
+   "source": "TfrmKleur, 1008:168a",
+   "how": "printing switched on and something coloured: the print button appears",
+   "reference": "screens/original/kleur-print.png",
+   "port": "screens/port/kleur-print.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-1",
+   "source": "TfrmStempel, 1000:23da",
+   "how": "stamping, sheet 1",
+   "reference": "screens/original/stempel-1.png",
+   "port": "screens/port/stempel-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-2",
+   "source": "TfrmStempel, 1000:23da",
+   "how": "stamping, sheet 2",
+   "reference": "screens/original/stempel-2.png",
+   "port": "screens/port/stempel-2.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-3",
+   "source": "TfrmStempel, 1000:23da",
+   "how": "stamping, sheet 3",
+   "reference": "screens/original/stempel-3.png",
+   "port": "screens/port/stempel-3.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-4",
+   "source": "TfrmStempel, 1000:23da",
+   "how": "stamping, sheet 4",
+   "reference": "screens/original/stempel-4.png",
+   "port": "screens/port/stempel-4.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-5",
+   "source": "TfrmStempel, 1000:23da",
+   "how": "stamping, sheet 5",
+   "reference": "screens/original/stempel-5.png",
+   "port": "screens/port/stempel-5.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "stempel-stamped",
+   "source": "TfrmStempel, 1000:36dd",
+   "how": "stamping: two stamps placed",
+   "reference": "screens/original/stempel-stamped.png",
+   "port": "screens/port/stempel-stamped.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    },
+    {
+     "box": [
+      190,
+      140,
+      230,
+      200
+     ],
+     "why": "the emulator puts the pointer up to one pixel beside the place asked for; with the same pointer place the stamps are identical (docs/functional-parity.md)"
+    }
+   ]
+  },
+  {
+   "id": "stempel-print",
+   "source": "TfrmStempel, 1000:2df2",
+   "how": "printing switched on: the print button appears",
+   "reference": "screens/original/stempel-print.png",
+   "port": "screens/port/stempel-print.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "watisdit-1",
+   "source": "TfrmWatIsDit",
+   "how": "what is this: nine animals",
+   "reference": "screens/original/watisdit-1.png",
+   "port": "screens/port/watisdit-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "source": "TAboutBox",
+   "how": "the \"i\" in the menu",
+   "reference": "screens/original/about.png",
+   "port": "screens/port/about.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "about-1",
+   "source": "TAboutBox1",
+   "how": "about: the first picture button",
+   "reference": "screens/original/about-1.png",
+   "port": "screens/port/about-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "about-2",
+   "source": "TAboutBox2",
+   "how": "about: the second picture button",
+   "reference": "screens/original/about-2.png",
+   "port": "screens/port/about-2.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-1",
+   "source": "TfrmOptions",
+   "how": "Alt+Shift+F1 in the menu, tab Algemeen",
+   "reference": "screens/original/options-1.png",
+   "port": "screens/port/options-1.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-1-off",
+   "source": "TfrmOptions",
+   "how": "tab Algemeen with its check boxes clicked off",
+   "reference": "screens/original/options-1-off.png",
+   "port": "screens/port/options-1-off.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-2",
+   "source": "TfrmOptions",
+   "how": "Alt+Shift+F1 in the menu, tab Toetsenbord",
+   "reference": "screens/original/options-2.png",
+   "port": "screens/port/options-2.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-2-off",
+   "source": "TfrmOptions",
+   "how": "tab Toetsenbord with its check boxes clicked off",
+   "reference": "screens/original/options-2-off.png",
+   "port": "screens/port/options-2-off.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-3",
+   "source": "TfrmOptions",
+   "how": "Alt+Shift+F1 in the menu, tab Muis",
+   "reference": "screens/original/options-3.png",
+   "port": "screens/port/options-3.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-3-off",
+   "source": "TfrmOptions",
+   "how": "tab Muis with its check boxes clicked off",
+   "reference": "screens/original/options-3-off.png",
+   "port": "screens/port/options-3-off.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  },
+  {
+   "id": "options-print",
+   "source": "TfrmOptions",
+   "how": "Bescherming off and Printen on: the slider for the delay is free",
+   "reference": "screens/original/options-print.png",
+   "port": "screens/port/options-print.png",
+   "ignore": [
+    {
+     "box": [
+      600,
+      460,
+      40,
+      20
+     ],
+     "why": "the mouse pointer, parked here in the original; the port draws it outside the picture"
+    }
+   ],
+   "difference": "letter shapes only: the port draws with the free Liberation fonts, the original with the Windows 3.1 fonts Arial, System and MS Sans Serif, which may not be shared. Places, sizes and line breaks are the same"
+  }
+ ],
+ "replaced": [
+  {
+   "original": "GDI TextOut, ExtTextOut, GetTextExtent and the font choice of Windows",
+   "port": "source/host/text16.js",
+   "screens": [
+    "lees-1",
+    "options-1",
+    "about"
+   ]
+  },
+  {
+   "original": "GDI BitBlt, StretchDIBits, FloodFill, palettes and regions",
+   "port": "source/host/gdi16.js, source/host/gdiapi16.js",
+   "screens": [
+    "kleur-1",
+    "kleur-colours",
+    "stempel-1",
+    "watisdit-1"
+   ]
+  },
+  {
+   "original": "USER check boxes, radio buttons and push buttons",
+   "port": "source/host/controls16.js",
+   "screens": [
+    "options-1",
+    "options-1-off",
+    "options-2-off",
+    "options-3"
+   ]
+  }
+ ],
+ "behavior": [
+  {
+   "id": "new-save",
+   "source": "TfrmOptions OK button and FUN_1020_021c, NIJNTJE.INI on drive C",
+   "how": "the settings file of a new player, and the same file after switching printing on with OK; read from both programs",
+   "reference": "behavior/original/settings.json",
+   "port": "behavior/port/settings.json"
+  }
+ ],
+ "cases": {
+  "first-start": [
+   "menu"
+  ],
+  "every-menu": [
+   "menu",
+   "about",
+   "about-1",
+   "about-2"
+  ],
+  "settings": [
+   "options-1",
+   "options-1-off",
+   "options-2",
+   "options-2-off",
+   "options-3",
+   "options-3-off",
+   "options-print"
+  ],
+  "in-game-menu": {
+   "none": "the original has no pause menu"
+  },
+  "quit": {
+   "none": "the original closes at once with the red button; the port then shows its own start page"
+  },
+  "failure": {
+   "none": "nothing can be lost in this game"
+  },
+  "result": [
+   "kleur-colours",
+   "stempel-stamped"
+  ],
+  "finished-game": {
+   "none": "the game has no end and keeps no progress"
+  },
+  "reward": {
+   "none": "the game gives no prizes"
+  },
+  "full-list": {
+   "none": "there are no lists"
+  },
+  "longest-text": [
+   "lees-1",
+   "lees-2",
+   "lees-3",
+   "lees-4",
+   "lees-5",
+   "lees-6",
+   "lees-7",
+   "lees-8",
+   "lees-9",
+   "lees-10",
+   "lees-11",
+   "lees-12"
+  ],
+  "control-states": [
+   "kleur-print",
+   "stempel-print",
+   "options-1",
+   "options-1-off",
+   "options-2",
+   "options-2-off",
+   "options-3",
+   "options-3-off",
+   "options-print"
+  ],
+  "new-save": [
+   "new-save"
+  ],
+  "player-name": {
+   "none": "the game never asks for a name and shows none"
+  },
+  "sounds": {
+   "none": "the translated program starts its own sound files by name; every one was found on the disc (docs/hidden-content.md)"
+  },
+  "given-once": {
+   "none": "nothing is won"
+  },
+  "every-win": {
+   "none": "nothing is won"
+  },
+  "shop-and-locks": {
+   "none": "nothing is sold or locked"
+  },
+  "old-save": {
+   "none": "this is the first release"
+  },
+  "unused-files": {
+   "none": "no file on the disc is left unused (docs/hidden-content.md)"
+  }
+ }
+}

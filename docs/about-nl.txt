@@ -1,0 +1,17 @@
+nijntje en de dieren (1997)
+
+Dit is de originele Nederlandse cd-rom uit 1997, gemaakt door Addo Stuur en uitgegeven door A.W. Bruna Uitgevers, naar de boeken van Dick Bruna. Programma: Visual Reality, Daniël Meure. Stem: Femke de Velde. Het Windows-programma is omgezet naar WebAssembly. De tekeningen, teksten en geluiden komen ongewijzigd van de cd.
+
+Zo speel je
+Kies in het hoofdmenu een van de vier onderdelen: lezen, kleuren, stempelen of "wat is dit?". De rode pijl op elk scherm brengt je terug.
+
+Afdrukken
+Tekeningen kunnen worden afgedrukt. Net als op de cd staat dat eerst uit: open in het hoofdmenu de instellingen van het spel (tandwiel, of Alt+Shift+F1) zet "Bescherming" uit en "Printen mogelijk" aan. De knop komt tevoorschijn als er iets gekleurd of gestempeld is.
+
+Anders dan op de cd
+Pauze, overslaan, aanraken met een zichtbare aanwijzer, controller en deze instellingen zijn toegevoegd.
+
+Je instellingen staan in deze browser of app.
+
+Broncode en downloads: github.com/NostalgiaRealm/Nijntje-en-de-Dieren
+Het spel en nijntje blijven eigendom van de oorspronkelijke makers. Deze versie is een project van fans zonder winstoogmerk.

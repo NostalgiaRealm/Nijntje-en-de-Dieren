@@ -1,0 +1,21 @@
+
+/* ==== FUN_1038_38ea @ 1038:38ea ==== 
+ * signature: undefined __cdecl16far FUN_1038_38ea(void)
+ * body: 1038:38ea-1038:3912
+ */
+
+void __cdecl16far FUN_1038_38ea(void)
+
+{
+  undefined1 local_3;
+  
+  local_3 = '\0';
+  while( true ) {
+    FUN_1070_3953((undefined4 *)*(undefined4 *)(local_3 * 4 + 0x1648));
+    if (local_3 == '\n') break;
+    local_3 = local_3 + '\x01';
+  }
+  return;
+}
+
+

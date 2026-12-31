@@ -1,0 +1,104 @@
+{
+"module": "INSTAL.DLL",
+"sha256": "dbe59767792d7583ff2c0d761a694d66d698d3e0167e361ebaf4fadff0bd52a5",
+"ghidra_selector_rule": "0x1000+8*(seg-1)",
+"functions": [
+{
+"seg": 1,
+"off": 16,
+"addr": "1000:0010",
+"evidence": [
+"callf",
+"callf:0001:0550"
+],
+"insns": 19,
+"bytes": 40,
+"calls": [],
+"farcalls": [],
+"imports": [
+[
+"KERNEL",
+24
+]
+],
+"tables": [],
+"indirect": [],
+"returns": 1,
+"noreturn": false,
+"bad": null,
+"tailjumps": [],
+"handlers": []
+},
+{
+"seg": 1,
+"off": 56,
+"addr": "1000:0038",
+"evidence": [
+"export:1:WEP"
+],
+"insns": 13,
+"bytes": 22,
+"calls": [],
+"farcalls": [],
+"imports": [],
+"tables": [],
+"indirect": [],
+"returns": 1,
+"noreturn": false,
+"bad": null,
+"tailjumps": [],
+"handlers": []
+},
+{
+"seg": 1,
+"off": 1340,
+"addr": "1000:053c",
+"evidence": [
+"export:2:___EXPORTEDSTUB"
+],
+"insns": 13,
+"bytes": 19,
+"calls": [],
+"farcalls": [],
+"imports": [],
+"tables": [],
+"indirect": [],
+"returns": 1,
+"noreturn": false,
+"bad": null,
+"tailjumps": [],
+"handlers": []
+},
+{
+"seg": 1,
+"off": 1360,
+"addr": "1000:0550",
+"evidence": [
+"cs:ip"
+],
+"insns": 21,
+"bytes": 34,
+"calls": [],
+"farcalls": [
+[
+1,
+16
+]
+],
+"imports": [
+[
+"KERNEL",
+4
+]
+],
+"tables": [],
+"indirect": [],
+"returns": 1,
+"noreturn": false,
+"bad": null,
+"tailjumps": [],
+"handlers": []
+}
+],
+"rejected": []
+}

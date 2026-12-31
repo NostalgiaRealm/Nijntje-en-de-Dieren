@@ -1,0 +1,95 @@
+
+/* ==== FUN_1040_206f @ 1040:206f ==== 
+ * signature: undefined __stdcall16far FUN_1040_206f(uint param_1, byte * param_2)
+ * body: 1040:206f-1040:2131;1040:2135-1040:22a5
+ */
+
+void __stdcall16far FUN_1040_206f(uint param_1,byte *param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined2 unaff_SS;
+  byte *pbVar3;
+  byte *pbVar4;
+  byte local_20a [256];
+  byte local_10a [4];
+  byte local_106 [252];
+  undefined4 local_a;
+  int local_4;
+  
+  *param_2 = 0;
+  if ((param_1 & 0x2000) != 0) {
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_106);
+    FUN_1070_3404(param_2,pbVar3);
+    FUN_1070_3483((byte *)0x10781754,pbVar3);
+    FUN_1070_341e(0xff,param_2,pbVar3);
+  }
+  if ((param_1 & 0x4000) != 0) {
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_106);
+    FUN_1070_3404(param_2,pbVar3);
+    FUN_1070_3483((byte *)0x1078175c,pbVar3);
+    FUN_1070_341e(0xff,param_2,pbVar3);
+  }
+  if ((param_1 & 0x8000) != 0) {
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_106);
+    FUN_1070_3404(param_2,pbVar3);
+    FUN_1070_3483((byte *)0x10781764,pbVar3);
+    FUN_1070_341e(0xff,param_2,pbVar3);
+  }
+  local_4 = 0;
+  while( true ) {
+    iVar2 = local_4 * 7;
+    local_a = (byte *)CONCAT22(0x1078,(byte *)(iVar2 + 0x7a0));
+    if ((byte)param_1 < *(byte *)(iVar2 + 0x7a0)) {
+      return;
+    }
+    if ((byte)param_1 <= *(byte *)(iVar2 + 0x7a1)) break;
+    if (local_4 == 0xc) {
+      *param_2 = 0;
+      return;
+    }
+    local_4 = local_4 + 1;
+  }
+  cVar1 = *(char *)(iVar2 + 0x7a2);
+  if (cVar1 == '\x02') {
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_10a);
+    FUN_1070_3404(param_2,pbVar3);
+    FUN_1070_3483((byte *)CONCAT22(0x1078,(byte *)((char)((((byte *)local_a)[3] + (byte)param_1) -
+                                                         *local_a) * 8 + 0x16dc)),pbVar3);
+    FUN_1070_341e(0xff,param_2,pbVar3);
+    return;
+  }
+  if (cVar1 == '\x03') {
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_10a);
+    FUN_1070_3404(param_2,pbVar3);
+    FUN_1070_3483((byte *)CONCAT22(0x1078,(byte *)((char)((((byte *)local_a)[3] + (byte)param_1) -
+                                                         *local_a) * 2 + 0x780)),pbVar3);
+    FUN_1070_341e(0xff,param_2,pbVar3);
+    return;
+  }
+  if (cVar1 == '\x01') {
+    pbVar4 = (byte *)CONCAT22(unaff_SS,local_10a);
+    FUN_1070_3404(param_2,pbVar4);
+    FUN_1070_3483(*(byte **)((byte *)local_a + 3),pbVar4);
+    pbVar3 = (byte *)CONCAT22(unaff_SS,local_20a);
+    FUN_1070_3520(((byte)param_1 - *local_a) + 'A',pbVar3);
+    FUN_1070_3483(pbVar3,pbVar4);
+    FUN_1070_341e(0xff,param_2,pbVar4);
+    return;
+  }
+  if (cVar1 != '\0') {
+    return;
+  }
+  pbVar4 = (byte *)CONCAT22(unaff_SS,local_10a);
+  FUN_1070_3404(param_2,pbVar4);
+  FUN_1070_3483(*(byte **)((byte *)local_a + 3),pbVar4);
+  pbVar3 = (byte *)CONCAT22(unaff_SS,local_20a);
+  iVar2 = (param_1 & 0xff) - (uint)*local_a;
+  FUN_1070_0734(iVar2,iVar2 >> 0xf,pbVar3);
+  FUN_1070_3483(pbVar3,pbVar4);
+  FUN_1070_341e(0xff,param_2,pbVar4);
+  return;
+}
+
+

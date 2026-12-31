@@ -1,0 +1,9 @@
+id,path,group,role
+game__NIJNTJE1.EXE,original/disc/NIJNTJE/NIJNTJE1/NIJNTJE1.EXE,game,The game (Borland Delphi 1)
+installer__INSTAL.EXE,original/disc/INSTAL.EXE,side,InstallShield setup driven by INSTALL.INS
+installer__INSTAL.DLL,original/disc/INSTAL.DLL,side,Library of the setup
+viewer__IVIEW.EXE,original/disc/WWW/IVIEW.EXE,side,I-View: off-line viewer for the publisher's web pages in WWW
+viewer__CTL3D.DLL,original/disc/WWW/CTL3D.DLL,side,Microsoft 3D controls used by IVIEW.EXE
+viewer__TC_GIF.DLL,original/disc/WWW/TC_GIF.DLL,side,GIF reader of IVIEW.EXE
+viewer__TC_JPG.DLL,original/disc/WWW/TC_JPG.DLL,side,JPEG reader of IVIEW.EXE
+bruna__NIJNDEMO.EXE,original/demo-bruna/NIJNTJE/NIJNDEMO.EXE,side,Demo of the Nijntje series from the A.W. Bruna demo CD-ROM

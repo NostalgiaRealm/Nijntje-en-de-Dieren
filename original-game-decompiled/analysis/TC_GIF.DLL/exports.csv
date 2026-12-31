@@ -1,0 +1,5 @@
+ordinal,name,seg,offset,flags,kind
+1,WEP,1,2600,3,movable
+2,?GIF2BMP@@ZCPEUAN_FRAME_LIST@@PEDPEHPEK1PEJ@Z,1,3a94,3,movable
+3,___EXPORTEDSTUB,1,191c,3,movable
+4,?WEP@@ZCHH@Z,1,3a82,3,movable

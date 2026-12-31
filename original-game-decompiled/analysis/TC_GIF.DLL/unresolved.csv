@@ -1,0 +1,6 @@
+seg,function,site,instruction
+1,0838,0853,lcall [0x2d6]
+1,0908,0916,lcall [di]
+1,0a57,0a81,call di
+1,0a57,0ae4,lcall [0x116]
+1,22ec,2356,jmp word ptr [bp - 6]

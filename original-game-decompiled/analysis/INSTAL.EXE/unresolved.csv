@@ -1,0 +1,11 @@
+seg,function,site,instruction
+1,313c,3183,lcall [bp - 6]
+1,3252,32a3,lcall [0xa36]
+1,3252,32b6,lcall [0xa36]
+1,33a3,33ac,lcall [0xa36]
+1,33cc,33d6,call cx
+1,33db,33e9,lcall [di]
+1,340a,3428,jmp bx
+1,345e,35d7,jmp word ptr [0xa0c]
+1,4230,423c,jmp cx
+1,4730,4772,call word ptr [0xa32]

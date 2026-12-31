@@ -1,0 +1,16 @@
+{
+ "module": "TC_GIF",
+ "sha256": "03c47d6b7abb87ecdcf1583d6a0ec33b0e8e210bf965296354f59397f6a13bab",
+ "flags": "8301",
+ "autodata": 2,
+ "heap": 1024,
+ "stack": 0,
+ "cs_ip": "1:0054",
+ "ss_sp": "0:0000",
+ "expected_windows": "3.0a",
+ "modrefs": [
+  "KERNEL",
+  "WIN87EM"
+ ],
+ "alignment_shift": 4
+}

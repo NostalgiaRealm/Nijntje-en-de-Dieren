@@ -1,0 +1,263 @@
+{
+ "title": "Nijntje Help",
+ "topics": [
+  {
+   "id": "2Z98ZRP",
+   "title": "Inhoud",
+   "keys": [
+    "Inhoud"
+   ],
+   "blocks": [
+    {
+     "h": 1,
+     "text": "Inhoud muizen met Nijntje"
+    },
+    {
+     "p": [
+      {
+       "text": "Algemene instellingen",
+       "to": "2N7EVX"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "text": "Toetsenbord-instellingen",
+       "to": "W0LWGH"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "text": "Muis-instellingen",
+       "to": "LPX0HR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2N7EVX",
+   "title": "Algemene instellingen",
+   "keys": [
+    "algemeen",
+    "instellingen"
+   ],
+   "blocks": [
+    {
+     "h": 1,
+     "text": "Algemene instellingen"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALIAAAAhBAMAAACPVuy2AAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAA6UlEQVR42u2UORLDIAxF1ankquqUjjZdruobkC+BbQw4mWxNBhkGgTTPWrBJfyU0yZM8yf9MvlxNbr8gk0nEjj9ACaQjhwSJKnjeZ4uPATlEN3yfvBQyoSTiwxTBi4j8EKvgGFqeUDGFs8mdpU65kEOikOvMKMk+sIMzb4fquk8zYKmcj4UuZFoIdVZ33TwRpDZkpLKSLauKDGfxFFsyhZ6s2pF5j5mbmHUcM0Je78ahGi+QZVznFIysnmDdQSOjPaVNw2ocOyjj+zy+P1wdP7hxrUMmu/qELOcf6GrqyTG5zL/oJE/ymdwBwIsZbrmvIPsAAAAASUVORK5CYII=",
+     "w": 178,
+     "h": 33
+    },
+    {
+     "p": [
+      "Is dit vakje aangekruist, dan kan het kind het programma met de Stop-knop verlaten (waarna het in Windows terechtkomt). Wilt u dat niet, dan kunt u dit vakje leeg laten. De Stop-knop zal dan niet te zien zijn en het kind kan het programma niet meer zelf afsluiten. De enige mogelijkheid om het programma af te sluiten, is met de toetsencombinatie Alt+F4."
+     ]
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAlBAMAAABPI/HUAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAk0lEQVR42u2TsQ6DMAxEb7uxv+rN3Vi78clwTqPUCIhAXSo1h2Ih6x4+CwV+UxjAHwHPV2i+ASA0uYGtb8nDHfBYJAHJZt0J3wAGNzpo70oQTp0WdwOoqUdml79UpxU/6TyeAH028oQbqAA7QLRZgagXgBrJU6RTQDu0pSMeP8Dh0n1loLz1ASD9h2kpGjduAD8OrDNlJTdVPYO0AAAAAElFTkSuQmCC",
+     "w": 96,
+     "h": 37
+    },
+    {
+     "p": [
+      "Is dit vakje aangevinkt, dan hebben standaard toetsencombinaties als Ctrl+Esc en Alt+Tab geen effect. Dit betekent dat het kind niet per ongeluk in een ander Windows-programma terecht kan komen."
+     ]
+    },
+    {
+     "p": [
+      "Let op! Als dit vakje is aangevinkt, kunnen er geen tekeningen worden afgedrukt."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Printen"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAAiBAMAAACUz5eQAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAp0lEQVR42u2UsQ7DIBBDvXnsr95GN9Zu/eTER4tUJCC0SqQO5yAEyfFiLBKkc2QIUID+EHR/uJ4ngODKmuuGjculA9Btk7Iz+HrQLx++5VIQ5J+6oKFXGBPUoL5sjUsg1dM5Xi8OhfZJbcOQOo7qQoBsQXCvxm9B9LhaR+knR6Kwt7XFjCoolbDfoDZsWwHNzu7kWHyASp9nnwCXQHkriv9RgAJ0FWgHv3FiWs8vYkAAAAAASUVORK5CYII=",
+     "w": 143,
+     "h": 34
+    },
+    {
+     "p": [
+      "Is dit vakje aangevinkt, dan kan bij sommige onderdelen de tekening worden afgedrukt. Is het vakje leeg, dan kan er niet afgedrukt worden."
+     ]
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAAApBAMAAAC2Mu2/AAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAABN0lEQVR42u2YvXKDQAyE1e3rbqd0pEyXV02X0pHEkXAZIMkgbBxLwxz4ftBn3Upgi57cpAALsAALsLPhYvZ2ZkBvngvwPwJSUgFFkAwIRSYg0iN4X4Avu+w1tvhQQNllw9ftGiCdl8va70LN9QxL3OJhvsmTX/Q4XBfFbJRrgJd9djxgmmJmgEIShA1YRRPCGphUvTcUa9027nPUG7EVHWByHWSXJK5BuFs6uR9+YSDKsde/ARXTp5jmS671JHFHzbMdVsQD0MLngNoBzubcDBCNpkVwERChklsAhjqxDSiTEpYq07vqEw4DDDxPAPdvwvQkUbYkaYDBN87hchHLDOBPTxJ+nrBVxbsQpgZwG5DjO0+c5LeLh9QAHvGjCWcH1HuKIP888H0DHhGw/lkowAIswAJ8KMAPaHSt4m5yO50AAAAASUVORK5CYII=",
+     "w": 320,
+     "h": 41
+    },
+    {
+     "p": [
+      "Met deze schuifbalk stelt u in na hoeveel minuten de printknop weer actief wordt nadat op deze knop is geklikt."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Geluid"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGEAAAAcBAMAAACDlMyPAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAnElEQVR42u3TMQ6DMAwF0L959FW9uVtWtl6VG6TfTgCp0EaROnTAchjgP3AUAZ8swy3+UTyWqOeMQFRxR96wtuyb0MoqkRHfo0Oh5S06EusmIGbOjgkZYAsuhFakYJzpvuIRpySQs8CKvg8DDmF8A0QuBXQT7odgtvVZ8BMprE+FoagawmOC2Ar2nX+cqp3HxJnndUaUmnX/g78VLwhVaE2ur7IiAAAAAElFTkSuQmCC",
+     "w": 97,
+     "h": 28
+    },
+    {
+     "p": [
+      "Is dit vakje leeg, dan is het geluid van het programma uitgeschakeld. Het piepje dat u hoort als met de muis wordt geklikt, kunt u ook uitzetten, bij het onderdeel ",
+      {
+       "text": "Auditieve feedback",
+       "to": "LPX0HR"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W0LWGH",
+   "title": "Toetsenbord-instellingen",
+   "keys": [
+    "instellingen",
+    "toetsenbord"
+   ],
+   "blocks": [
+    {
+     "h": 1,
+     "text": "Toetsenbord-instellingen"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAH0AAAAeBAMAAADzzgziAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAApUlEQVR42u2UsRLDIAiG/43RV2Vj7dY8rpujBWJMc/RyrY6V5Pgl8p2gXiBTxlj84uf5za0M8w+oURF1IaWP6IavaqWcOfw7nyd5NF5bALE+JqpHjD7HFPhcc+NZ2F9y2b3Hvr5WYx8jn5BOHmBTlwsPyD4XeKC+rW8Z5HLhexj7R6qf6v+az/38fI+k7Z810wa4q/84/8H793Q/zle3sv4f/8a/AKrwYN064hfBAAAAAElFTkSuQmCC",
+     "w": 125,
+     "h": 30
+    },
+    {
+     "p": [
+      "Is dit vakje leeg, dan is het toetsenbord uitgeschakeld. Deze instelling kunt u alleen kiezen als de muis aan staat, anders zou het programma niet meer te bedienen zijn."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Toetsenbordbediening"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQ4AAAAZBAMAAAAyO90BAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAABSElEQVR42u2VMbeCMAyFs+Vt/NW7lQ03/blujLwkTVMpoHIcdCjIaUkv6df0nkrpNy7qHJ3jHY7xdv0FjvFCfwJCxMCejh/6JgDouJZ4MSsiKTccl2G5DxYODj7KaRHGGu6AA3toXFu0HMuyTN/nGAfhmGfn4ESsQ6QdyK3TPkSsoMqRAyQS7eVHupI9Cyl/JlqERhsZ11bf9jlkzyEgeif72rD0xdePZAIdFW1IsoAd0YNlqKSJcfUgs2Lws3pIHvWgTSKLTfBt0DqRLT8CMR8Fh3QbDssRHC7NwE85EA7QNHBfc50WGw6u9eC2Hq3GGuxzrH3KR/tSU57loDWHt1uO67TMUzk/zGbFbKn6tOyLU6ZsaAs0+xI+VWQyZ6pPfRzFp1uOadbfiYvfOLXwOk3LkaQepw7iejAQf8DB/f+2c3SOzvHh9Q8tYbj+8kXxUwAAAABJRU5ErkJggg==",
+     "w": 270,
+     "h": 25
+    },
+    {
+     "p": [
+      "Elke toetsaanslag heeft effect. Kies deze instelling voor heel jonge kinderen die nog op het toetsenbord rammen."
+     ]
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPEAAAAZBAMAAAAS8tXVAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAABO0lEQVR42u2VvXLDIBCEr9t0etXtUCd3yuO6U0nuFoj+YydFPOORBoyA5T7uOGFLL3poF/kivzm5/xxfQ+5v9jGuQoBa/VcNzHBqBg8wZZ4qG/Kty/cuFNUGFwtEpnf4BBkHm+GixY6ccx6W4/9F7rtseZpinB5UAwGfMguBv1YyY9AFFgqjaopDKOOhN9n02DVNNaaWOCDfrXNyGNBxMDyFhEA4TTeLwJdxKVTlCjCXVLtMbT6Mkdr4KTl2LwiVUQhnAKvRTjNZimLZHV2TaStykZb04mm0C5nV58YBtmTOPnPn81ZDLTshzxm2JLfSzvkXZG7ItT0gj0OeBnWVYUqrmmHQcVdyEeyj/Z1hVLQFVl6wGlOGHZGHKcryE9heOc/cG3h8de3IyX1OP5HnJWbp72Re/1UX+f3JX4UxBDWAwAnkAAAAAElFTkSuQmCC",
+     "w": 241,
+     "h": 25
+    },
+    {
+     "p": [
+      "De spatiebalk heeft effect. Kies deze instelling voor kinderen die onderscheid beginnen te maken tussen de diverse toetsen van het toetsenbord."
+     ]
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU0AAAAbBAMAAAAKfsCpAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAABmUlEQVR42u2Wu3KDQAxF1anMr95O6ZLSf0y50WsfZoF4Ji7syTKYBe1FOmglMMlbbKDFuTgX5/M4b7e34LwRGShxm8mfHrG7xwx86pKJLibnC8aFEglROT+pFNrUhlF2zDlYMIeHXuABTm6cLEde+sgj50cp2zYEeFHO76Lbl5uJzErQGoCuoB4ttNmYbNBrgHVOwPBB1UJNYJxp12tzAv95TVW93WDy5lXvamobNEDE5iNO8+UTbHTwMoDXY/ixVMENmgWOJ4gzH0Kg9dnsnnvXRaUx910oInFm1bxUJSqBu5o5PR2WR1URwaPaM1mazVXndBpX50wTcHrx3ZwkJ9GOMyP5qtxxxk3RRFecmSuJlNZ8Ct/n01u1RkQXjJzo+cSUzzzpZ00dC3XA2fpo5Kx7ZeDf1v1PnNhxtsq745RSZPP69D4yUfYRZZlSpMv7SLKPal8g+6hzRh/N6976CH3dozsN0yvblbWPdpxSfJ9exfOHYXhZnAoO3+ryyMSZuH83S5GncPYZInkGJ9b/pcW5OBfn4vwHnD956IQvRsOWzgAAAABJRU5ErkJggg==",
+     "w": 333,
+     "h": 27
+    },
+    {
+     "p": [
+      "Zowel de spatiebalk als de pijltjestoetsen hebben effect. Kies deze instelling voor kinderen die nog niet kunnen muizen, maar wel verband zien tussen toetsenbord en beeldscherm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LPX0HR",
+   "title": "Muis-instellingen",
+   "keys": [
+    "instellingen",
+    "muis"
+   ],
+   "blocks": [
+    {
+     "h": 1,
+     "text": "Muis-instellingen"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGUAAAAcBAMAAACKf2z1AAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAjklEQVR42u3TPQrDMAwF4Le9UVf1pm5Zs/WquYEqyTgNhKbWUjrkIbDBfPgfWk7DbX5rHmvkWTOILNo0SpUzRszzNjprxA0VFbMNQyW9E0NexEcjhjCeNBzbIs6bGwYb7GBaDtGLFwaSZ8BucopsL4xPs5vW1/bVmOxnnYQTa+v3U3oH2a+ZxTL3P/0/8wLAcIBBzpNGlwAAAABJRU5ErkJggg==",
+     "w": 101,
+     "h": 28
+    },
+    {
+     "p": [
+      "Is dit vakje leeg, dan is de muiswijzer niet meer zichtbaar."
+     ]
+    },
+    {
+     "p": [
+      "Deze instelling kunt u alleen kiezen als het toetsenbord aan staat."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Muiswijzer"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFkAAAAZBAMAAACofZ/wAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAgElEQVR42u3TMQuAIBAF4Lc59ldvO7ca/bltjq87i6hBTWiKREXw43iHCB0Ygl+/pFMa0AkwLqrhvJGqjiCR77peO05kfqwXrhPnXSOI2A6xU00DruHAsIUWX21dasOpa6Cb5KCldr/Lq64kiUpqviRpdqks837VeHlSB/S3f8MGIPAFpDgfEE8AAAAASUVORK5CYII=",
+     "w": 89,
+     "h": 25
+    },
+    {
+     "p": [
+      "Kiest u deze instelling, dan heeft de muiswijzer de vorm van een handje."
+     ]
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAYBAMAAACfNGefAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAAZklEQVR42u3SKw7AMAgAUFznuCqOOuq6484hGW2y1FHExMQI8oVPADgZ8MMUrGdPwdrgcAlQiCiCDe1C5sKuYmhmkoAVHaoOGLd+4HbGVZFfgmuZHeximoKiI2dQfEKvyCn44X+8AfP3xq4igYHSAAAAAElFTkSuQmCC",
+     "w": 80,
+     "h": 24
+    },
+    {
+     "p": [
+      "Kiest u deze instelling, dan heeft de muiswijzer de vorm van een grote pijl."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Muisknoppen"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAAAeBAMAAACS+uzlAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAABGUlEQVR42u2VMXLEIAxFf6eSq6pTOrfpctW9ASt9gY2zOJNJsjsp0K4xmC89JPAY9hLDwizMwvwY8/Ye9vF0DMI2U4s/r5k9Ppe5WNxmmFLdtu7yBUa/wSb9ElNegrklRlVFXQRRV3rLm3ey7z+EGwQuEqE4ND6LKGHcWTSdYUpFx7iXek+5dkI9UAw5xeB8ItFLsWgKLGdFzptzYHBDbZgI56tCDKIlJocxC4yYYFhbRMOEQATTogFlwGjbhgzNoNYxWfeOMempD9nYZTaezIBpVbLdeQ90KpqyaMPsWLTp3tRCjNemOYC6aOmcR8AiJno2pMihPx+B4ax9fm9+ZbofZjuf5wPD9i8wgF1jtkpbH4KFWZj/g7kDRylEJL+3cDMAAAAASUVORK5CYII=",
+     "w": 204,
+     "h": 30
+    },
+    {
+     "p": [
+      "Is dit vakje leeg, dan is er geen functioneel onderscheid tussen de linker en rechter muisknop."
+     ]
+    },
+    {
+     "h": 2,
+     "text": "Auditieve feedback"
+    },
+    {
+     "img": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKEAAAAdBAMAAAAwdxGLAAAAMFBMVEUAAACAAAAAgACAgAAAAICAAIAAgIDAwMCAgID/AAAA/wD//wAAAP//AP8A//////9PEyZJAAAA1UlEQVR42u3UMQ7DIAwF0L95zFW9ee3WHpeNkfqbkAgptFHFViynSuLyAsEKbHIolvhn4isiTxQf8JDMS+3Kx5lYX/kqFo+cfZzYtWg/iClEmyiiimqAqhiYjkDAqYv6hdSCQmKkp2AkppIo8m/qSYrpByGKrnlFolyn62w8bSBu2DL3+hgCcLKnSM5qLUSNucpYBEontjzEWjlFabdH7xHbvteXosaqeX5fTNE90Y9cbL/qAKW9jrYzn1e99+O9NtEb3fOM37zfkgliicjr+7jEJX4V3+qjJKYuq5zPAAAAAElFTkSuQmCC",
+     "w": 161,
+     "h": 29
+    },
+    {
+     "p": [
+      "Is dit vakje leeg, dan hoort u geen piepje als de muisknop wordt ingedrukt."
+     ]
+    }
+   ]
+  }
+ ]
+}

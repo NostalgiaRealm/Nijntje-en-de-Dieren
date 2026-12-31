@@ -1,0 +1,66 @@
+[
+ {
+  "id": "game__NIJNTJE1.EXE",
+  "primary_location": "original/disc/NIJNTJE/NIJNTJE1/NIJNTJE1.EXE",
+  "group": "game",
+  "role": "The game (Borland Delphi 1)",
+  "size": 542464,
+  "sha256": "157c9e1a1471629cdf959401c39175d6f4281386303a3205642e7803ca109538"
+ },
+ {
+  "id": "installer__INSTAL.EXE",
+  "primary_location": "original/disc/INSTAL.EXE",
+  "group": "side",
+  "role": "InstallShield setup driven by INSTALL.INS",
+  "size": 286720,
+  "sha256": "0c16d296db10727e91a34701142ce1d54a11464d0cee4b5004b6bd9659fd9bbd"
+ },
+ {
+  "id": "installer__INSTAL.DLL",
+  "primary_location": "original/disc/INSTAL.DLL",
+  "group": "side",
+  "role": "Library of the setup",
+  "size": 9264,
+  "sha256": "dbe59767792d7583ff2c0d761a694d66d698d3e0167e361ebaf4fadff0bd52a5"
+ },
+ {
+  "id": "viewer__IVIEW.EXE",
+  "primary_location": "original/disc/WWW/IVIEW.EXE",
+  "group": "side",
+  "role": "I-View: off-line viewer for the publisher's web pages in WWW",
+  "size": 556944,
+  "sha256": "63aafd66a740bb5f3eceb2cda5ed80cc5746ccf1eef71b1ce1a498d42bc3e1dc"
+ },
+ {
+  "id": "viewer__CTL3D.DLL",
+  "primary_location": "original/disc/WWW/CTL3D.DLL",
+  "group": "side",
+  "role": "Microsoft 3D controls used by IVIEW.EXE",
+  "size": 26768,
+  "sha256": "b8e49ee96df4c5c88a76425ac38def02d65cdc4dfdc6f76ce1bfb30c034e32f7"
+ },
+ {
+  "id": "viewer__TC_GIF.DLL",
+  "primary_location": "original/disc/WWW/TC_GIF.DLL",
+  "group": "side",
+  "role": "GIF reader of IVIEW.EXE",
+  "size": 49440,
+  "sha256": "03c47d6b7abb87ecdcf1583d6a0ec33b0e8e210bf965296354f59397f6a13bab"
+ },
+ {
+  "id": "viewer__TC_JPG.DLL",
+  "primary_location": "original/disc/WWW/TC_JPG.DLL",
+  "group": "side",
+  "role": "JPEG reader of IVIEW.EXE",
+  "size": 99552,
+  "sha256": "2d61562666b3121a5b8c4e3482a92ae9c28a9dec2823ef8493387348b6f7b62d"
+ },
+ {
+  "id": "bruna__NIJNDEMO.EXE",
+  "primary_location": "original/demo-bruna/NIJNTJE/NIJNDEMO.EXE",
+  "group": "side",
+  "role": "Demo of the Nijntje series from the A.W. Bruna demo CD-ROM",
+  "size": 501504,
+  "sha256": "4ffdf8e28c92b546e54fd9ab8aac86baf4c3828f188fafa2cae8bed6c2964ba0"
+ }
+]

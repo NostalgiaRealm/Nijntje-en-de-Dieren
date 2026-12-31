@@ -1,0 +1,7 @@
+seg,function,site,instruction
+2,08f4,09c3,lcall [0x414]
+2,0aca,0b43,lcall [0x41c]
+2,0db6,0e48,call word ptr es:[bx + 0x18]
+2,1978,1b74,lcall [0x418]
+2,1f3c,1ff3,call word ptr es:[bx + 0x18]
+3,00be,014c,lcall [0x41c]

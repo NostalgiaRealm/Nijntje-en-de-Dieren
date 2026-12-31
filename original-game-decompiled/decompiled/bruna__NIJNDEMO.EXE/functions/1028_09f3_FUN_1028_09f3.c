@@ -1,0 +1,38 @@
+
+/* ==== FUN_1028_09f3 @ 1028:09f3 ==== 
+ * signature: undefined __stdcall16far FUN_1028_09f3(void)
+ * body: 1028:09f3-1028:0a4f
+ */
+
+void __stdcall16far FUN_1028_09f3(undefined4 *param_1)
+
+{
+  undefined2 *puVar1;
+  undefined1 uVar2;
+  undefined4 *puVar3;
+  undefined2 uVar4;
+  byte bVar5;
+  
+  FUN_1068_27e3();
+  bVar5 = 0;
+  while( true ) {
+    puVar3 = (undefined4 *)param_1;
+    uVar4 = (undefined2)((ulong)param_1 >> 0x10);
+    if ((bVar5 < 0x10) &&
+       ((*(uint *)((int)puVar3 + 0x172) & (1 << (bVar5 & 0xf) | 1U >> 0x10 - (bVar5 & 0xf))) != 0))
+    {
+      uVar2 = 1;
+    }
+    else {
+      uVar2 = 0;
+    }
+    *(undefined1 *)((int)puVar3 + (char)bVar5 * 0x10 + 0xdf) = uVar2;
+    if (bVar5 == 8) break;
+    bVar5 = bVar5 + 1;
+  }
+  puVar1 = (undefined2 *)((int)*param_1 + 0x44);
+  (*(code *)*puVar1)(0x1068,puVar3,uVar4);
+  return;
+}
+
+

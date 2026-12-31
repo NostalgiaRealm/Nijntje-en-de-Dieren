@@ -1,0 +1,151 @@
+object AboutBox: TAboutBox
+  Left = 385
+  Top = 226
+  BorderStyle = bsDialog
+  Caption = 'Over nijntje en de dieren'
+  ClientHeight = 379
+  ClientWidth = 350
+  Font.Color = clBlack
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = [fsBold]
+  Icon.Data = { 766 bytes }
+  PixelsPerInch = 96
+  Position = poScreenCenter
+  TextHeight = 13
+  object SpeedButton1: TSpeedButton
+    Left = 16
+    Top = 328
+    Width = 41
+    Height = 41
+    Glyph.Data = { 634 bytes }
+    OnClick = SpeedButton1Click
+  end
+  object SpeedButton2: TSpeedButton
+    Left = 56
+    Top = 328
+    Width = 41
+    Height = 41
+    Glyph.Data = { 634 bytes }
+    OnClick = SpeedButton2Click
+  end
+  object Panel1: TPanel
+    Left = 13
+    Top = 8
+    Width = 329
+    Height = 313
+    BevelInner = bvRaised
+    BevelOuter = bvLowered
+    TabOrder = 0
+    object ProductName: TLabel
+      Left = 51
+      Top = 80
+      Width = 227
+      Height = 29
+      Alignment = taCenter
+      Caption = 'nijntje en de dieren'
+      Font.Color = clBlack
+      Font.Height = -24
+      Font.Name = 'MS Sans Serif'
+      Font.Style = [fsBold]
+      ParentFont = False
+      IsControl = True
+    end
+    object Copyright: TLabel
+      Left = 63
+      Top = 200
+      Width = 203
+      Height = 13
+      Alignment = taCenter
+      Caption = '(c) 1997 A.W. Bruna Uitgevers B.V.'
+      Font.Color = clBlack
+      Font.Height = -11
+      Font.Name = 'MS Sans Serif'
+      Font.Style = [fsBold]
+      ParentFont = False
+      IsControl = True
+    end
+    object Comments: TLabel
+      Left = 77
+      Top = 284
+      Width = 176
+      Height = 21
+      Alignment = taCenter
+      Caption = 'Produced by Visual Reality , 1997'
+      Font.Color = clBlack
+      Font.Height = -11
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      WordWrap = True
+      IsControl = True
+    end
+    object Label1: TLabel
+      Left = 47
+      Top = 152
+      Width = 234
+      Height = 13
+      Alignment = taCenter
+      Caption = 'Programma-ontwerp: (c) 1997 Addo Stuur'
+    end
+    object Label2: TLabel
+      Left = 47
+      Top = 136
+      Width = 236
+      Height = 13
+      Alignment = taCenter
+      Caption = 'Gebaseerd op de boeken van Dick Bruna'
+    end
+    object ProgramIcon: TImage
+      Left = 71
+      Top = 8
+      Width = 187
+      Height = 66
+      AutoSize = True
+      Picture.Data = { 6466 bytes }
+      Stretch = True
+      IsControl = True
+    end
+    object Label3: TLabel
+      Left = 98
+      Top = 224
+      Width = 132
+      Height = 13
+      Alignment = taCenter
+      Caption = 'Stem : Femke de Velde'
+    end
+    object Label4: TLabel
+      Left = 43
+      Top = 184
+      Width = 242
+      Height = 13
+      Alignment = taCenter
+      Caption = 'Programmeur: Visual Reality, Daniël Meure'
+    end
+    object Label5: TLabel
+      Left = 26
+      Top = 168
+      Width = 282
+      Height = 13
+      Alignment = taCenter
+      Caption = 'Illustraties Dick Bruna, (c) Mercis B.V. 1953-1997'
+    end
+    object Label6: TLabel
+      Left = 51
+      Top = 248
+      Width = 226
+      Height = 13
+      Alignment = taCenter
+      Caption = 'ISBN 90-229-3975-8  All rights reserved'
+    end
+  end
+  object Button1: TButton
+    Left = 264
+    Top = 344
+    Width = 73
+    Height = 25
+    Caption = 'OK'
+    ModalResult = 1
+    TabOrder = 1
+  end
+end

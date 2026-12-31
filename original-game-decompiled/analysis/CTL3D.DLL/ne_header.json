@@ -1,0 +1,17 @@
+{
+ "module": "CTL3D",
+ "sha256": "b8e49ee96df4c5c88a76425ac38def02d65cdc4dfdc6f76ce1bfb30c034e32f7",
+ "flags": "8301",
+ "autodata": 4,
+ "heap": 8096,
+ "stack": 0,
+ "cs_ip": "3:0eb0",
+ "ss_sp": "0:0000",
+ "expected_windows": "3.00",
+ "modrefs": [
+  "KERNEL",
+  "GDI",
+  "USER"
+ ],
+ "alignment_shift": 4
+}

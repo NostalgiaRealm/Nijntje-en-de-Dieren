@@ -1,0 +1,22 @@
+
+/* ==== TfrmStempel_Stamp7MouseUp @ 1000:3645 ==== 
+ * signature: undefined __stdcall16far TfrmStempel_Stamp7MouseUp(undefined4 param_1)
+ * body: 1000:3645-1000:3690
+ */
+
+void __stdcall16far TfrmStempel_Stamp7MouseUp(undefined4 param_1)
+
+{
+  char cVar1;
+  char in_stack_0000000e;
+  
+  FUN_1070_288e();
+  FUN_1028_3d94();
+  if ((((DAT_1078_163c != '\0') || (in_stack_0000000e != '\x01')) && (DAT_1078_1637 == '\0')) &&
+     (cVar1 = FUN_1020_3f96(*(undefined4 *)((int)param_1 + 0x188)), cVar1 == '\0')) {
+    FUN_1000_2d3a(param_1,3);
+  }
+  return;
+}
+
+

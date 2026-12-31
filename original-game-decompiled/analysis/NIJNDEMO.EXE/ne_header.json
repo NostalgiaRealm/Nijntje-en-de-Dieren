@@ -1,0 +1,26 @@
+{
+ "module": "NIJNDEMO",
+ "sha256": "4ffdf8e28c92b546e54fd9ab8aac86baf4c3828f188fafa2cae8bed6c2964ba0",
+ "flags": "030a",
+ "autodata": 15,
+ "heap": 8192,
+ "stack": 16384,
+ "cs_ip": "1:0017",
+ "ss_sp": "15:0000",
+ "expected_windows": "3.0a",
+ "modrefs": [
+  "MMSYSTEM",
+  "KERNEL",
+  "KERNEL",
+  "TOOLHELP",
+  "KERNEL",
+  "GDI",
+  "USER",
+  "KEYBOARD",
+  "KERNEL",
+  "USER",
+  "WIN87EM",
+  "KEYBOARD"
+ ],
+ "alignment_shift": 8
+}

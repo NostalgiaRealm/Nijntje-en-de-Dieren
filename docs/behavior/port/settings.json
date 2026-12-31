@@ -1,0 +1,62 @@
+{
+ "new player": {
+  "Main": {
+   "CD-ROM": "D:",
+   "Data1": "D:\\NIJNTJE\\NIJNTJE1",
+   "Data2": "",
+   "Data3": "",
+   "InstallDir1": "D:\\NIJNTJE\\NIJNTJE1",
+   "InstallDir2": "",
+   "InstallDir3": ""
+  },
+  "Algemeen": {
+   "Stoppen": "1",
+   "Printen": "0",
+   "PrintVertraging": "0",
+   "Geluid": "1"
+  },
+  "Toetsenbord": {
+   "Aan": "1",
+   "bediening": "2"
+  },
+  "Muis": {
+   "SignaalWijzer": "1",
+   "SignaalKnop": "1",
+   "Aan": "1",
+   "Wijzer": "1",
+   "LinksRechts": "1"
+  }
+ },
+ "printing switched on": {
+  "Main": {
+   "CD-ROM": "D:",
+   "Data1": "D:\\NIJNTJE\\NIJNTJE1",
+   "Data2": "",
+   "Data3": "",
+   "InstallDir1": "D:\\NIJNTJE\\NIJNTJE1",
+   "InstallDir2": "",
+   "InstallDir3": ""
+  },
+  "Algemeen": {
+   "Stoppen": "1",
+   "Printen": "1",
+   "PrintVertraging": "0",
+   "Geluid": "1",
+   "Bescherming": "0"
+  },
+  "Toetsenbord": {
+   "Aan": "1",
+   "bediening": "2"
+  },
+  "Muis": {
+   "SignaalWijzer": "1",
+   "SignaalKnop": "1",
+   "Aan": "1",
+   "Wijzer": "1",
+   "LinksRechts": "1"
+  },
+  "Voorleesboekje": {
+   "rijmen": "1"
+  }
+ }
+}

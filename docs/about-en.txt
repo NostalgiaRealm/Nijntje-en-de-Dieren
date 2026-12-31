@@ -1,0 +1,17 @@
+nijntje en de dieren (1997)
+
+This is the original Dutch CD-ROM from 1997, made by Addo Stuur and published by A.W. Bruna Uitgevers, after the books by Dick Bruna. Programming: Visual Reality, Daniël Meure. Voice: Femke de Velde. The Windows program was converted to WebAssembly. The drawings, texts and sounds come unchanged from the disc. All speech is Dutch.
+
+How to play
+Choose one of the four parts in the main menu: reading, colouring, stamping or "what is this?". The red arrow on each screen goes back.
+
+Printing
+Drawings can be printed. As on the disc this is off at first: open the settings of the game in the main menu (cogwheel, or Alt+Shift+F1) turn "Bescherming" off and "Printen mogelijk" on. The button appears once something has been coloured or stamped.
+
+Different from the disc
+Pause, skipping, touch with a visible cursor, controller support and these settings were added.
+
+Your settings are kept in this browser or app.
+
+Source and downloads: github.com/NostalgiaRealm/Nijntje-en-de-Dieren
+The game and Miffy remain the property of their original makers. This version is a non-profit fan project.

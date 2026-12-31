@@ -1,0 +1,6 @@
+address	result	evidence
+1000:035a	created	reloc:gap_after_return
+1000:07f8	created	reloc:data_farptr:2:02e2
+1000:0891	created	reloc:gap_after_return
+1000:0b9e	created	reloc:data_farptr:2:00ae
+1000:120e	created	reloc:data_farptr:2:02de

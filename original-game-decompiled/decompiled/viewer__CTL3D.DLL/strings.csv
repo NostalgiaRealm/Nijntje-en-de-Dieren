@@ -1,0 +1,47 @@
+address,length,type,value,referenced_from_functions
+1008:0010,8,string,Button,
+1008:002c,8,string,ListBox,
+1008:0064,12,string,ComboBox,
+1008:0080,8,string,Static,
+1008:009c,12,string,ComboLBox,
+1010:0280,8,string,windows,
+1010:0288,10,string,kanjimenu,
+1010:0292,12,string,hangeulmenu,
+1010:029e,6,string,roman,
+1010:02a4,8,string,english,
+1010:02b2,8,string,hangeul,
+1010:09ba,10,string,user.exe,
+1010:09c4,17,string,SETWINDOWSHOOKEX,
+1010:09d6,20,string,UNHOOKWINDOWSHOOKEX,
+1010:09ea,15,string,CALLNEXTHOOKEX,
+1018:0090,26,string,"R6000
+- stack overflow
+",1008:42a6
+1018:00ac,31,string,"R6003
+- integer divide by 0
+",
+1018:00cd,44,string,"R6009
+- not enough space for environment
+",
+1018:00fb,33,string,"R6018
+- unexpected heap error
+",
+1018:0123,16,string,run-time error ,
+1018:0135,45,string,"R6002
+- floating-point support not loaded
+",
+1028:0004,16,string,VS_VERSION_INFO,
+1028:004c,16,string,StringFileInfo,
+1028:0070,12,string,CompanyName,
+1028:007c,24,string,Microsoft Corporation,
+1028:0098,16,string,FileDescription,
+1028:00a8,28,string,Ctl3D 3D Windows Controls,
+1028:00c8,12,string,FileVersion,
+1028:00e4,16,string,InternalName,
+1028:0100,16,string,LegalCopyright,
+1028:011b,29,string, Microsoft Corp. 1992-1995,
+1028:013c,12,string,ProductName,
+1028:0148,20,string,3D Windows Controls,
+1028:0160,16,string,ProductVersion,
+1028:0180,12,string,VarFileInfo,
+1028:0190,12,string,Translation,

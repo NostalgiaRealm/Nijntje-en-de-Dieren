@@ -1,0 +1,23 @@
+{
+ "program": "TC_GIF.DLL",
+ "language": "x86:LE:16:Protected Mode",
+ "compiler_spec": "default",
+ "image_base": "0000:0000",
+ "ghidra_version": "12.1.4",
+ "functions": 107,
+ "decompiled": 107,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 19,
+ "instructions": 7341,
+ "executable_bytes": 21006,
+ "executable_bytes_without_instructions": 1804,
+ "gap_padding_bytes": 81,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 1715,
+ "instruction_bytes_outside_functions": 13,
+ "unreachable_after_noreturn_regions": 0,
+ "unreachable_after_noreturn_bytes": 0,
+ "error_bookmarks": 0
+}

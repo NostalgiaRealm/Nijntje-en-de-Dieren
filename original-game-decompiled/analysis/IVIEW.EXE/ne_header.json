@@ -1,0 +1,25 @@
+{
+ "module": "IVIEW",
+ "sha256": "63aafd66a740bb5f3eceb2cda5ed80cc5746ccf1eef71b1ce1a498d42bc3e1dc",
+ "flags": "030a",
+ "autodata": 12,
+ "heap": 1024,
+ "stack": 10240,
+ "cs_ip": "9:001a",
+ "ss_sp": "12:0000",
+ "expected_windows": "3.0a",
+ "modrefs": [
+  "KERNEL",
+  "GDI",
+  "USER",
+  "KEYBOARD",
+  "WIN87EM",
+  "TC_GIF",
+  "TC_JPG",
+  "CTL3D",
+  "COMMDLG",
+  "MMSYSTEM",
+  "SHELL"
+ ],
+ "alignment_shift": 4
+}

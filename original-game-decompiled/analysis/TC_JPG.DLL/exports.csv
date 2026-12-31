@@ -1,0 +1,4 @@
+ordinal,name,seg,offset,flags,kind
+1,WEP,3,3aa6,3,movable
+2,___EXPORTEDSTUB,1,2b18,3,movable
+3,JPG2BMP,3,3b9c,3,movable

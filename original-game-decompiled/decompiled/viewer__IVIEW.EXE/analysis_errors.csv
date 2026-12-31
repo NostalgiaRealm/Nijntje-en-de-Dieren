@@ -1,0 +1,7 @@
+address,category,comment
+1040:c35e,Bad Instruction,Unable to resolve constructor at 1040:c35e (flow from 1040:c35b)
+1040:c3ce,Bad Instruction,Unable to resolve constructor at 1040:c3ce (flow from 1040:c3ca)
+1040:c479,Bad Instruction,Failed to disassemble at 1040:c479 due to conflicting instruction at 1040:c47b (flow from 1040:c475)
+1040:c4ae,Bad Instruction,Unable to resolve constructor at 1040:c4ae (flow from 1040:c4ab)
+1040:c28a,Bad Instruction,Could not follow disassembly flow into non-existing memory at 0c10:186f (flow from 1040:c28a)
+1040:c43a,Bad Instruction,Could not follow disassembly flow into non-existing memory at f010:40bd (flow from 1040:c43a)

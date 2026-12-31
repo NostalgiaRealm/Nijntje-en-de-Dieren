@@ -1,0 +1,42 @@
+
+/* ==== FUN_1068_2958 @ 1068:2958 ==== 
+ * signature: undefined __stdcall16far FUN_1068_2958(void)
+ * body: 1068:2958-1068:2960;1068:2967-1068:29bc
+ */
+
+void __stdcall16far FUN_1068_2958(undefined2 param_1,undefined2 *param_2)
+
+{
+  code *pcVar1;
+  undefined2 uVar2;
+  undefined2 *puVar3;
+  undefined2 uVar4;
+  bool bVar5;
+  undefined2 in_stack_00000000;
+  
+  uVar4 = (undefined2)((ulong)param_2 >> 0x10);
+  puVar3 = (undefined2 *)param_2;
+  if (puVar3[1] != -0x2850) {
+    if (puVar3[1] != -0x284d) {
+      DAT_1070_0bde = 0x66;
+      return;
+    }
+    FUN_1068_29d9(puVar3,uVar4);
+  }
+  uVar2 = 0;
+  if (*(char *)(puVar3 + 0x18) != '\0') {
+    bVar5 = false;
+    pcVar1 = (code *)swi(0x21);
+    uVar2 = (*pcVar1)();
+    if (bVar5) {
+      *(undefined2 *)&DAT_1070_0bde = uVar2;
+      return;
+    }
+  }
+  puVar3[1] = 0xd7b3;
+  *param_2 = uVar2;
+  puVar3[2] = param_1;
+  return;
+}
+
+

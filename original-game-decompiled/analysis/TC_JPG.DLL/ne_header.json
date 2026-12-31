@@ -1,0 +1,16 @@
+{
+ "module": "TC_JPG",
+ "sha256": "2d61562666b3121a5b8c4e3482a92ae9c28a9dec2823ef8493387348b6f7b62d",
+ "flags": "8301",
+ "autodata": 4,
+ "heap": 1024,
+ "stack": 0,
+ "cs_ip": "1:0054",
+ "ss_sp": "0:0000",
+ "expected_windows": "3.0a",
+ "modrefs": [
+  "KERNEL",
+  "WIN87EM"
+ ],
+ "alignment_shift": 4
+}
