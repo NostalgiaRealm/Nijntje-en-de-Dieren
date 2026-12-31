@@ -23,6 +23,26 @@ Five more Nijntje programs are planned on the same base. Keep the translator, th
 
 `tools/recomp/`, `source/host/`, `source/web/channel.js`, `net.js` and `page/` come from Zoeken naar Robot Spot 1.2.3. The page, `touch-cursor.js`, `electron/` and `deploy/` follow Grote Groene Muizen - Kolder Keuken 1.1.0. `tools/win16-specs/` comes from Wine (LGPL, see its SOURCE.md).
 
+## Commands
+
+| Task | Command |
+|---|---|
+| Translate, build, serve | `npm run recompile && npm run build && npm run serve` |
+| Tables and screens | `npm run check`; pictures side by side: `node tools/screens.mjs check docs/screens.json --out work/screens` |
+| Play-through, 3 browsers | `Q node tools/kit/check-browsers.mjs`, also with `--phone` |
+| Installed Chrome and Firefox | `Q node tools/kit/check-installed.mjs chrome\|firefox` |
+| Controller, overlays, touch | `Q node tools/check-controls.mjs pad\|overlay\|touch --browser chromium\|firefox\|webkit` |
+| Refused downloads, update, speed | `Q node tools/kit/check-limit.mjs`, `check-upgrade.mjs --old A --new B`, `check-speed.mjs` |
+| Android, Linux app, Wine | `Q node tools/kit/check-android.mjs --serial …`, `check-app.mjs --exe …`, `check-wine.sh SETUP ZIP NEW_FOLDER` |
+| Release | commit, tag, `deploy/package-release.sh`, push, draft on GitHub, `tools/kit/publish.sh VERSION`, `deploy/deploy-site.sh` |
+| Original | `python3 tools/original/win31.py start\|steps\|do\|stop work/ref` |
+
+`Q` is `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-audio`. The checks play `dist/`; build first. The program ignores its buttons while a picture slides in: tests wait with `still()` from `tools/lib/play.mjs`.
+
+## Controller
+
+Sticks move the cursor, D-pad moves it in small steps, A / Cross clicks and drags, B / Circle goes back to the menu, X / Square skips speech, Y / Triangle opens the game's options in the menu, Start pauses and opens the settings, holding Select / View does what F9 does. In windows of the port the D-pad chooses, A presses, B closes.
+
 ## Working rules
 
 When I ask you to release a small fix that has already been checked, use that result. Bump the version, package the checked change for the usual targets, publish it and confirm the uploads completed. Skip repeat tests, optional CI test jobs and the usual release QA checklist. If packaging or uploading fails, address that step.

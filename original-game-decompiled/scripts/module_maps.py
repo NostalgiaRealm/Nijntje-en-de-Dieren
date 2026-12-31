@@ -8,7 +8,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ne import NE
 from ne_relocs import sites, ATYPE
-GH = '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16'
+GH = os.path.join(os.environ.get('GHIDRA_HOME', ''), 'Ghidra/Features/Base/data/symbols/win16')   # Ghidra's folder
 def load_names(root):
     names = {}
     for f in os.listdir(GH):

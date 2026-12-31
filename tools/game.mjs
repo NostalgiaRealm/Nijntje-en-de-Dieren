@@ -1,5 +1,5 @@
 // How the port kit's checks (tools/kit/) play this game: recompiled code in a worker, mouse or finger.
-import { still, back, boot, click, colour, ini, isColour, open, options, st, until } from './lib/play.mjs';
+import { at, still, back, boot, click, colour, ini, isColour, open, options, st, until } from './lib/play.mjs';
 const YELLOW = '#fdd01c';
 export default {
   title: 'Nijntje en de Dieren', github: 'NostalgiaRealm/Nijntje-en-de-Dieren', gitlab: 'Nostalgia_Realm/Nijntje-en-de-Dieren',
@@ -34,6 +34,11 @@ export default {
     await boot(p); const v = await p.page.evaluate(() => Number(document.getElementById('s-vol').value)), w = await ini(p, 'Muis', 'Wijzer');
     check('the options and the volume are kept', w === was.wijzer && v === was.volume, `Wijzer=${w}, volume ${v}`);
   },
-  async scene(p) { await boot(p); await open(p, 'TfrmLees'); await until(p, () => __game.state().talk > 1200, 20000, 'speech'); },
-  async repeat(p) { await back(p); await open(p, 'TfrmLees'); await until(p, () => __game.state().talk > 1200, 20000, 'speech'); await p.sleep(1500); },
+  // the busiest moment: colouring pictures that slide in one after another (the reading page stands still)
+  async scene(p) {
+    await boot(p); await open(p, 'TfrmKleur'); const [clientX, clientY] = await at(p, 585, 201);
+    await p.page.evaluate(([x, y]) => { const send = (t, b) => document.getElementById('screen').dispatchEvent(new PointerEvent(t, { pointerId: 1, pointerType: 'mouse', isPrimary: true, bubbles: true, cancelable: true, clientX: x, clientY: y, button: 0, buttons: b })); window.__turn = setInterval(() => { send('pointermove', 0); send('pointerdown', 1); setTimeout(() => send('pointerup', 0), 60); }, 400); }, [clientX, clientY]);
+    await p.sleep(3000);
+  },
+  async repeat(p) { await p.page.evaluate(() => clearInterval(window.__turn)); await back(p); await open(p, 'TfrmLees'); await until(p, () => __game.state().talk > 1200, 20000, 'speech'); await p.sleep(1500); },
 };

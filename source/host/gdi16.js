@@ -284,8 +284,10 @@ export class Gdi {
     const fg = this.devColor(dc, dc.text), bg = this.devColor(dc, dc.bk);
     for (const c of clip.rects) {
       const r = R.isect(rc, c); if (R.empty(r)) continue;
+      const plain = solid !== null && ((rop >>> 16) & 0xff) === 0xf0;
       for (let y = r.t; y < r.b; y++) {
         const row = y * s.w;
+        if (plain) { s.bits.fill(solid & 0xff, row + r.l, row + r.r); continue; }
         for (let x = r.l; x < r.r; x++) {
           let p;
           if (solid !== null) p = solid;
@@ -356,8 +358,16 @@ export class Gdi {
     const ssurf = useSrc ? src.surf : null;
     const stretch = useSrc && (swa !== w || sha !== h);
     const mono = ds.bpp === 1 ? 1 : 0xff;
+    // a plain copy between two surfaces of the same depth goes a row at a time
+    const rows = ((rop >>> 16) & 0xff) === 0xcc && useSrc && ssurf !== ds && ssurf.bpp === ds.bpp && !stretch && !mirrorX && !mirrorY;
     for (const c of clip.rects) {
       const r = R.isect(rc, c); if (R.empty(r)) continue;
+      const fx = sx0 + r.l - x0, fy = sy0 + r.t - y0;
+      if (rows && fx >= 0 && fy >= 0 && fx + r.r - r.l <= ssurf.w && fy + r.b - r.t <= ssurf.h) {
+        for (let y = r.t, from = fy * ssurf.w + fx; y < r.b; y++, from += ssurf.w) ds.bits.set(ssurf.bits.subarray(from, from + r.r - r.l), y * ds.w + r.l);
+        if (ds === this.screen) this.markDirty(r);
+        continue;
+      }
       for (let y = r.t; y < r.b; y++) {
         let ry = y - y0; if (mirrorY) ry = h - 1 - ry;
         const syy = useSrc ? sy0 + (stretch ? Math.floor(ry * sha / h) : ry) : 0;

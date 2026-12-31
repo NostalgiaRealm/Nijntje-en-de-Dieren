@@ -344,7 +344,7 @@ function showPrint(doc) {
   for (const p of doc.pages) {
     const cv = document.createElement('canvas'); cv.width = p.w; cv.height = p.h;
     cv.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(p.rgba), p.w, p.h), 0, 0);
-    const img = new Image(); img.src = cv.toDataURL('image/png'); img.alt = T.printPage; box.append(img);
+    const img = new Image(); img.src = cv.toDataURL('image/png'); img.alt = T.printPage; img.decoding = 'async'; box.append(img);
   }
   $('print').hidden = false; setPaused(true); $('print-go').focus();
 }
