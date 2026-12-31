@@ -43,6 +43,7 @@ The program moves things only in the slide of a new picture: a Windows timer of 
 | Processor time, a phone's screen, pictures sliding in one after another | 2.5 ms per picture on the busiest thread; memory level at 67 MB |
 | Fixed tables ([table-limits.md](table-limits.md)) | all files fit |
 | Opened only: stamping, "wat is dit?", about, help, exit | opened; two stamps placed and compared |
+| Public website, signed out, 31 December 2026: every file compared with the build, gzip, ranges, 404 and 416 answers; played with a restart in Chromium, Firefox, WebKit and at phone size in Chromium; the Ready to Play card in four languages and its Play link | passed (320 checks) |
 
 Not tested: a real printer, a real controller, a real iPhone, iPad or Android device, native Windows, and macOS (the two apps were built and signed ad hoc on Linux and their signatures read back, never started). Not every page, word and stamp was played.
 
