@@ -27,7 +27,7 @@ Five more Nijntje programs are planned on the same base. Keep the translator, th
 
 | Task | Command |
 |---|---|
-| Translate, build, serve | `npm run recompile && npm run build && npm run serve` |
+| Translate, build, serve | `npm run recompile && npm run build && npm run serve` (Python with capstone: set `PORT_PYTHON`, also for `deploy/package-release.sh`) |
 | Tables and screens | `npm run check`; pictures side by side: `node tools/screens.mjs check docs/screens.json --out work/screens` |
 | Play-through, 3 browsers | `Q node tools/kit/check-browsers.mjs`, also with `--phone` |
 | Installed Chrome and Firefox | `Q node tools/kit/check-installed.mjs chrome\|firefox` |
