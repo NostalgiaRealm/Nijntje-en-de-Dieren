@@ -17,8 +17,16 @@ export const GAME = {
     const dir = DIR.slice(0, -1);
     return { [this.ini]: discIni.replace('CD-ROM=', 'CD-ROM=D:').replace('Data1=', 'Data1=' + dir).replace('InstallDir1=', 'InstallDir1=' + dir) };
   },
-  /** disc files the program reads that belong in the one download at the start; the others are fetched when opened */
-  inPack: rel => /^NIJNTJE\/NIJNTJE1\/(PICS|TEXT)\//i.test(rel),
+  /** disc files the program reads that belong in the one download at the start: pictures, texts and what every start needs */
+  inPack: rel => /^NIJNTJE\/NIJNTJE1\/((PICS|TEXT)\/|NIJNTJE1\.EXE$|SOUND\/TITEL\.WAV$|SOUND\/LEES\/.*\.LST$)/i.test(rel),
+  /** small sounds that come in one bundle (they stay on the site one by one too, for a click before the bundle is there) */
+  setOf: rel => (/\/SOUND\/WATIS\d+\.WAV$/i.test(rel) ? 'watis' : /\/SOUND\/WOORD\//i.test(rel) ? 'woord' : null),
+  /** what to fetch ahead once the program has read this file (null: at the start), most urgent first */
+  ahead(path) {
+    const page = n => `${DIR}SOUND\\LEES\\P${n}.WAV`, at = path === null ? 0 : Number(/\\LEES\\P(\d+)\.WAV$/.exec(path)?.[1] || 0);
+    if (path === null) return [page(1), 'watis'];
+    return at ? [page(at + 1), page(at + 2), 'woord'] : [];
+  },
   /** the rest of the disc the program can open (sounds, and the program itself for its CD check) */
   onSite: rel => /^NIJNTJE\/NIJNTJE1\//i.test(rel) || /^(LEESMIJ\.TXT|NIJNTJE\.INI)$/i.test(rel),
   /** what the program itself still has for its makers: a line in its .INI file. The page hands it to the program for one

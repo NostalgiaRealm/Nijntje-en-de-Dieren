@@ -1,6 +1,6 @@
 {
   "name": "nijntje-en-de-dieren",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "nijntje en de dieren (1997): the original 16-bit Windows program recompiled to WebAssembly",
   "type": "module",

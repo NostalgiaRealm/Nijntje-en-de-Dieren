@@ -2,7 +2,7 @@
 
 ## Five sister games
 
-The series has six programs from the same makers, on the same Delphi components. The translator was run on all six (31 December 2026). None was started or ported.
+The series has six programs from the same makers, on the same Delphi components. The translator was run on all six (31 December 2026). All five were ported the same day, each in its own repository. This table shows where they started.
 
 | Program | Title | Own windows | Functions translated | Failed | Windows functions missing |
 |---|---|---|--:|--:|--:|
@@ -39,4 +39,5 @@ What each still needs:
 | `tools/help-from-rtf.py` | WinHelp file (through helpdeco) to one JSON file with pictures and links, shown by the page | new |
 | `source/web/main.js` | page with touch cursor, controller, pause, F9, settings, developer switches as lines in the .INI file | `files.json` now holds the size of every file, so an answer that ends early is noticed for each of them, also when the server gives no length |
 | `source/web/main.js` `draw()` | shows the game's picture | draws a still picture two more times: WebKit otherwise shows the picture before it. `seen()` in `tools/lib/play.mjs` reads what is on the screen; the game's own picture was right all the time. Found in Nijntje en het Feest |
+| `source/web/ahead.js`, `GAME.ahead`, `GAME.setOf`, `tools/check-slow.mjs` | the page fetches files ahead into shared memory while the game runs; the game thread never makes a request | new in 1.0.2, instead of the synchronous requests (`getSync`) the sister ports still have. For games whose page plays whole sounds. A game that mixes its sound in the game thread needs the loader of Tweenies |
 | `tools/lib/play.mjs` `still()` | waits until the picture stands still | these programs ignore their buttons while a picture slides in; a test that clicks earlier fails now and then |

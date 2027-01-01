@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (1 January 2027)
+
+- Turning a page no longer makes the game stand still on a slow connection. The speech of the coming pages is fetched while you read; before, every page waited for its own download (about 0.4 seconds on 4G, 1.5 seconds on 3G, both simulated).
+- The words and the sounds of "wat is dit?" come in two bundles, so the game makes fewer requests for them.
+
 ## 1.0.1 (31 December 2026)
 
 - In browsers built on WebKit, the engine of Safari, the screen could stay one picture behind while nothing moved: a coloured area stayed white until something else changed. It now shows the current picture.

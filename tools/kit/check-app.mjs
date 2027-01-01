@@ -18,7 +18,9 @@ if (cdp) {
   for (let i = 0; i < 90 && !page; i++) { b = await pw.chromium.connectOverCDP(`http://127.0.0.1:${cdp}`).catch(() => null); page = b?.contexts().flatMap((c) => c.pages()).find((p) => p.url().startsWith(game.app.scheme + ':')); if (!page) { await b?.close().catch(() => {}); await sleep(1000); } }
   if (!page) check('the window is there', false); else {
     watch(page); const w = opt('visit'), s = await visit(page, w, w === 'again' ? JSON.parse(fs.readFileSync(kept, 'utf8')) : null);
-    if (w === 'first') fs.writeFileSync(kept, JSON.stringify(s ?? null)); await sleep(1500); await page.evaluate(() => window.close()).catch(() => {}); await b.close().catch(() => {});
+    if (w === 'first') fs.writeFileSync(kept, JSON.stringify(s ?? null)); await sleep(1500); await page.evaluate(() => { const f = document.body.appendChild(document.createElement('iframe')); f.contentWindow.close.call(window); }).catch(() => {}); await b.close().catch(() => {});
+    // The browser's own close: a game's page can have put another in its place. The app writes its last settings while it closes.
+    let open = true; for (let i = 0; open && i < 100; i++) { open = await fetch(`http://127.0.0.1:${cdp}/json/version`).then(() => true, () => false); await sleep(100); } check(`${w} start: the app closes`, !open); await sleep(1000);
   }
 } else {
   const exe = path.resolve(ROOT, opt('exe')), profile = fs.mkdtempSync(path.join(os.tmpdir(), 'port-kit-app-')), env = { ...process.env, [game.app.profile]: profile, XDG_SESSION_TYPE: 'x11', ELECTRON_OZONE_PLATFORM_HINT: 'x11' };
